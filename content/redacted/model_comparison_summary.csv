@@ -1,0 +1,6 @@
+Model,Status,Quality,Avg_Response_Time,Avg_Answer_Length,Total_Errors
+llama3.1:8b,Winner,★★★★★,5.160513067245484,1174.6,0
+mistral:7b,Winner,★★★★★,4.065336751937866,1263.6,0
+deepseek-r1:7b,Winner,★★★★★,7.363979005813599,903.2,0
+gemma3:12b,Winner,★★★★★,9.27326774597168,1388.6,0
+qwen3:8b,Winner,★★★★★,11.846007061004638,1441.8,0

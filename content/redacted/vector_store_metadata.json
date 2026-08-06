@@ -1,0 +1,13 @@
+{
+  "total_chunks": 16778,
+  "successful_chunks": 16778,
+  "total_documents": 139,
+  "embedding_model": "nomic-embed-text",
+  "vector_store_path": "C:\\ai.19plus.grc\\db\\chroma_db",
+  "collection_name": "grc_documents_phase4",
+  "chunk_size": 500,
+  "chunk_overlap": 100,
+  "batch_size": 250,
+  "timestamp": "2026-07-31 18:55:24.790939",
+  "phase": "4"
+}

@@ -1,0 +1,3084 @@
+[
+  {
+    "filename": "111 COBIT4.1-executive_summary-membership 1.pdf",
+    "type": "pdf",
+    "pages": 34,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 17,
+      "risk": 14,
+      "control": 74,
+      "audit": 10,
+      "security": 23,
+      "governance": 102,
+      "process": 71,
+      "compliance": 14
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 8357
+  },
+  {
+    "filename": "111 COBIT4.1-executive_summary-membership.pdf",
+    "type": "pdf",
+    "pages": 31,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 35,
+      "risk": 38,
+      "control": 192,
+      "audit": 17,
+      "security": 38,
+      "governance": 192,
+      "process": 175,
+      "compliance": 16
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 14411
+  },
+  {
+    "filename": "2 - CCSI Backround Check  Procedure.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "audit": 1,
+      "security": 1,
+      "process": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to procure a consum er report (known as an",
+    "word_count": 816
+  },
+  {
+    "filename": "2019_DFAST_Severely-Adverse-Scenario_FAQs.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Unclassified",
+    "keywords": {
+      "risk": 3,
+      "control": 2,
+      "governance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 611
+  },
+  {
+    "filename": "2022-dfast-instructions.pdf",
+    "type": "pdf",
+    "pages": 158,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 13,
+      "risk": 298,
+      "control": 14,
+      "audit": 18,
+      "security": 18,
+      "governance": 58,
+      "process": 106,
+      "compliance": 279
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 66581
+  },
+  {
+    "filename": "27-migration-slides.pdf",
+    "type": "pdf",
+    "pages": 17,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "process": 15
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 846
+  },
+  {
+    "filename": "90 Day PP 12102016.pdf",
+    "type": "pdf",
+    "pages": 44,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 5,
+      "risk": 3,
+      "control": 4,
+      "audit": 8,
+      "governance": 21,
+      "process": 29,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2858
+  },
+  {
+    "filename": "Administrator Oracle SOA Fusion Middleware Server Middleware.pdf",
+    "type": "pdf",
+    "pages": 29,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 9,
+      "control": 20,
+      "audit": 10,
+      "security": 9,
+      "governance": 1,
+      "process": 12,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 8073
+  },
+  {
+    "filename": "AML img11222018_0001.pdf",
+    "type": "pdf",
+    "pages": 16,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 59,
+      "risk": 33,
+      "control": 3,
+      "audit": 21,
+      "governance": 3,
+      "process": 23,
+      "compliance": 31
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2047
+  },
+  {
+    "filename": "Asset Count - Asset Lab.pdf",
+    "type": "pdf",
+    "pages": 130,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 42,
+      "risk": 2,
+      "security": 33,
+      "governance": 3,
+      "process": 8,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3733
+  },
+  {
+    "filename": "ATC OCP.pdf",
+    "type": "pdf",
+    "pages": 37,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 4,
+      "control": 35,
+      "audit": 11,
+      "security": 5,
+      "governance": 27,
+      "process": 6,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 10419
+  },
+  {
+    "filename": "ATO 30-day assessment.pdf",
+    "type": "pdf",
+    "pages": 25,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 6,
+      "risk": 1,
+      "control": 28,
+      "audit": 56,
+      "governance": 20,
+      "process": 16,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 7434
+  },
+  {
+    "filename": "ATOC Budget FY17 Extended ACT2 82317.pdf",
+    "type": "pdf",
+    "pages": 17,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 8,
+      "control": 1,
+      "security": 3,
+      "governance": 17,
+      "process": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2250
+  },
+  {
+    "filename": "ATOC Budget FY18 Only 72817.pdf",
+    "type": "pdf",
+    "pages": 23,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 6,
+      "risk": 10,
+      "control": 2,
+      "audit": 9,
+      "security": 4,
+      "governance": 37,
+      "process": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3585
+  },
+  {
+    "filename": "ATOC Transition Plan September 23 2016.pdf",
+    "type": "pdf",
+    "pages": 18,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 6,
+      "risk": 12,
+      "control": 6,
+      "audit": 11,
+      "security": 1,
+      "governance": 19,
+      "process": 5,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3443
+  },
+  {
+    "filename": "ATOC Update Briefing to ERAW December 07 2016.pdf",
+    "type": "pdf",
+    "pages": 9,
+    "classification": "Unclassified",
+    "keywords": {
+      "governance": 1,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 429
+  },
+  {
+    "filename": "Banker-Channel-Tasks_v18.pdf",
+    "type": "pdf",
+    "pages": 235,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 13,
+      "risk": 7,
+      "control": 16,
+      "audit": 62,
+      "security": 2,
+      "process": 80,
+      "compliance": 12
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "providing mortgage",
+    "word_count": 20333
+  },
+  {
+    "filename": "Bill Rinckel               9-25-07.pdf",
+    "type": "pdf",
+    "pages": 15,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 26,
+      "risk": 7,
+      "control": 6,
+      "audit": 12,
+      "security": 16,
+      "governance": 35,
+      "process": 43,
+      "compliance": 7
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 5659
+  },
+  {
+    "filename": "Building ASCA Questions.pdf",
+    "type": "pdf",
+    "pages": 15,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 11,
+      "risk": 5,
+      "control": 29,
+      "audit": 11,
+      "security": 12,
+      "governance": 25,
+      "process": 35,
+      "compliance": 7
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3310
+  },
+  {
+    "filename": "CAP MITRE Funding Decision Matrix xxx.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {
+      "risk": 1,
+      "governance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 180
+  },
+  {
+    "filename": "CCSI Background - eTtemplate.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Unclassified",
+    "keywords": {},
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "Phone Number",
+    "word_count": 414
+  },
+  {
+    "filename": "CCSI Subcontract Agreement  - TM    Management Services (Allen Yip).pdf",
+    "type": "pdf",
+    "pages": 9,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 6,
+      "control": 1,
+      "governance": 5,
+      "process": 3,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "desires to subcontract with Alliance Supplier for the provision of temporary and/or",
+    "word_count": 3668
+  },
+  {
+    "filename": "Change Management 1 img12172018_0001.pdf",
+    "type": "pdf",
+    "pages": 50,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 127,
+      "risk": 85,
+      "control": 20,
+      "audit": 31,
+      "security": 8,
+      "governance": 115,
+      "process": 29,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "decisions, activities or",
+    "word_count": 11813
+  },
+  {
+    "filename": "Change Management Ticket img11212018_0001.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "risk": 3,
+      "control": 5,
+      "audit": 7,
+      "governance": 4,
+      "process": 5
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 559
+  },
+  {
+    "filename": "changes to RAP 6-20-2007.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Process",
+    "keywords": {
+      "policy": 1,
+      "risk": 53,
+      "control": 1,
+      "audit": 18,
+      "governance": 3,
+      "process": 4,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 640
+  },
+  {
+    "filename": "Change_Request_Form.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {
+      "control": 2,
+      "governance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 174
+  },
+  {
+    "filename": "citi 131117 Nov 6 Word & Powerpoint 45 pages (Submitted).pdf",
+    "type": "pdf",
+    "pages": 7,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 2,
+      "risk": 14,
+      "control": 2,
+      "audit": 1,
+      "governance": 1,
+      "process": 8
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1316
+  },
+  {
+    "filename": "citi cde img11162018_0001.pdf",
+    "type": "pdf",
+    "pages": 9,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 10,
+      "control": 2,
+      "audit": 1,
+      "governance": 5,
+      "process": 5,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 851
+  },
+  {
+    "filename": "COBIT 2019 Executive Summary_v1.1 .pdf",
+    "type": "pdf",
+    "pages": 19,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "risk": 6,
+      "control": 3,
+      "security": 10,
+      "governance": 36,
+      "process": 3,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1438
+  },
+  {
+    "filename": "COBIT 2019 Major Differences with COBIT 5_v1.1.pdf",
+    "type": "pdf",
+    "pages": 12,
+    "classification": "Process",
+    "keywords": {
+      "risk": 3,
+      "audit": 2,
+      "security": 1,
+      "governance": 19,
+      "process": 9
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 711
+  },
+  {
+    "filename": "COBIT 2019 Overview_v1.1.pdf",
+    "type": "pdf",
+    "pages": 38,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "risk": 6,
+      "control": 2,
+      "security": 5,
+      "governance": 109,
+      "process": 26,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2384
+  },
+  {
+    "filename": "COBIT structure.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 1,
+      "risk": 1,
+      "control": 4,
+      "audit": 1,
+      "security": 2,
+      "governance": 2,
+      "compliance": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": "to help achieve the company\u2019s goals and objectives. It also highlights the organizational and",
+    "word_count": 481
+  },
+  {
+    "filename": "COBIT VALIT-business-case[1].pdf",
+    "type": "pdf",
+    "pages": 28,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 17,
+      "risk": 116,
+      "control": 18,
+      "audit": 13,
+      "security": 2,
+      "governance": 93,
+      "process": 39,
+      "compliance": 6
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "or",
+    "word_count": 11197
+  },
+  {
+    "filename": "COBIT VALIT-framework[1].pdf",
+    "type": "pdf",
+    "pages": 32,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 11,
+      "risk": 59,
+      "control": 25,
+      "audit": 20,
+      "security": 1,
+      "governance": 213,
+      "process": 53,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 12789
+  },
+  {
+    "filename": "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
+    "type": "pdf",
+    "pages": 76,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 162,
+      "risk": 122,
+      "control": 191,
+      "audit": 58,
+      "security": 399,
+      "governance": 415,
+      "process": 136,
+      "compliance": 64
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "have designed and created this publication, titled COBIT Mapping: Overview",
+    "company": null,
+    "word_count": 26282
+  },
+  {
+    "filename": "COBITlaminate_online_RD3.pdf",
+    "type": "pdf",
+    "pages": 6,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 8,
+      "risk": 8,
+      "control": 5,
+      "security": 5,
+      "governance": 37,
+      "process": 4,
+      "compliance": 6
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1124
+  },
+  {
+    "filename": "Configuration Management img11212018_0002.pdf",
+    "type": "pdf",
+    "pages": 55,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 47,
+      "risk": 3,
+      "control": 62,
+      "audit": 18,
+      "governance": 88,
+      "process": 47,
+      "compliance": 13
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 8384
+  },
+  {
+    "filename": "Copy of PTO Budget 2017-2018 Yip.pdf",
+    "type": "pdf",
+    "pages": 6,
+    "classification": "Unclassified",
+    "keywords": {
+      "audit": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 559
+  },
+  {
+    "filename": "Copy of sProject.pdf",
+    "type": "pdf",
+    "pages": 28,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 10,
+      "audit": 1,
+      "governance": 11
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1631
+  },
+  {
+    "filename": "Data Operation img11202018_0002.pdf",
+    "type": "pdf",
+    "pages": 39,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 17,
+      "risk": 8,
+      "control": 11,
+      "audit": 12,
+      "governance": 18,
+      "process": 84,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 7065
+  },
+  {
+    "filename": "Database Security img11202018_0001.pdf",
+    "type": "pdf",
+    "pages": 40,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 10,
+      "risk": 4,
+      "control": 12,
+      "audit": 23,
+      "security": 114,
+      "governance": 20,
+      "process": 61,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 6944
+  },
+  {
+    "filename": "DDD Budget Rethink.pdf",
+    "type": "pdf",
+    "pages": 13,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 5,
+      "audit": 1,
+      "governance": 5
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 619
+  },
+  {
+    "filename": "Dec 7 .net framework security powerpoint.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 3,
+      "audit": 2,
+      "governance": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 181
+  },
+  {
+    "filename": "DEMO Requirements.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 9,
+      "risk": 3,
+      "control": 9,
+      "audit": 1,
+      "security": 6,
+      "governance": 4,
+      "process": 10,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 992
+  },
+  {
+    "filename": "dfast-2018-intructions-10b-50b.pdf",
+    "type": "pdf",
+    "pages": 24,
+    "classification": "Hybrid",
+    "keywords": {
+      "risk": 3,
+      "process": 2,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2027
+  },
+  {
+    "filename": "dfast-2018-templates-10b-50b.pdf",
+    "type": "pdf",
+    "pages": 18,
+    "classification": "Procedure",
+    "keywords": {
+      "risk": 21,
+      "control": 1,
+      "audit": 1,
+      "governance": 1,
+      "compliance": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": "or bank equity capital .........................BHCK3210 RCFD3210 RCON3210 CSAT3210 CSPT3210",
+    "word_count": 5905
+  },
+  {
+    "filename": "Dodd-Frank Act Stress Test (Company Run) OCC.pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 1,
+      "risk": 3,
+      "audit": 3,
+      "compliance": 6
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": "Run)",
+    "word_count": 1187
+  },
+  {
+    "filename": "DRAFT ATOC organization Sept 26.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 309
+  },
+  {
+    "filename": "DRAFT Initial Briefing OCCO to Sys Ops Transition August 18 2016.pdf",
+    "type": "pdf",
+    "pages": 13,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "risk": 4,
+      "governance": 5,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 740
+  },
+  {
+    "filename": "Draft Top 10.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Unclassified",
+    "keywords": {
+      "risk": 2,
+      "audit": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 545
+  },
+  {
+    "filename": "Dynamic Airspace demo 6.23.2016.pdf",
+    "type": "pdf",
+    "pages": 7,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "risk": 1,
+      "control": 3,
+      "audit": 1,
+      "governance": 7,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 589
+  },
+  {
+    "filename": "Economic Impact of the 2014 ZAU Outage (2014-11-06) no movie.pdf",
+    "type": "pdf",
+    "pages": 20,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 1,
+      "process": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1198
+  },
+  {
+    "filename": "Electronic signature consent.pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "control": 1,
+      "audit": 1,
+      "security": 2,
+      "governance": 2,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3342
+  },
+  {
+    "filename": "emc-migration-oracle-dwsrdf-technote.pdf",
+    "type": "pdf",
+    "pages": 25,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "control": 2,
+      "audit": 2,
+      "governance": 12,
+      "process": 11,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 4621
+  },
+  {
+    "filename": "ERAM BCP Plan.pdf",
+    "type": "pdf",
+    "pages": 10,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "audit": 9,
+      "security": 3,
+      "governance": 2,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 942
+  },
+  {
+    "filename": "EVM.pdf",
+    "type": "pdf",
+    "pages": 80,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "risk": 20,
+      "control": 7,
+      "audit": 79,
+      "security": 1,
+      "governance": 80,
+      "process": 6,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": false
+    },
+    "author": null,
+    "company": "has until",
+    "word_count": 13622
+  },
+  {
+    "filename": "Explain ATCSCC OT by Numbers DEC12Oss.pdf",
+    "type": "pdf",
+    "pages": 6,
+    "classification": "Policy",
+    "keywords": {
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 857
+  },
+  {
+    "filename": "Explaining ATCSCC OT by Numbers Dec12Oss.pdf",
+    "type": "pdf",
+    "pages": 6,
+    "classification": "Hybrid",
+    "keywords": {
+      "risk": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 281
+  },
+  {
+    "filename": "Explaining CC OT by Numbers DEC12Osproject.pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Hybrid",
+    "keywords": {
+      "risk": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 232
+  },
+  {
+    "filename": "exported Program Plan ee ss.pdf",
+    "type": "pdf",
+    "pages": 10,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "control": 1,
+      "audit": 20,
+      "governance": 3,
+      "process": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1868
+  },
+  {
+    "filename": "FINAL ATOC Briefing to OG September 28 2016 BH.pdf",
+    "type": "pdf",
+    "pages": 10,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "risk": 1,
+      "governance": 1,
+      "process": 1,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 627
+  },
+  {
+    "filename": "FINAL Initial Briefing ATOC Transition OG Sept 28 2016 v4.pdf",
+    "type": "pdf",
+    "pages": 13,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "risk": 1,
+      "audit": 1,
+      "governance": 1,
+      "process": 4,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 834
+  },
+  {
+    "filename": "Final_2022-Public-Disclosures-FHFA_SA.pdf",
+    "type": "pdf",
+    "pages": 9,
+    "classification": "Procedure",
+    "keywords": {
+      "risk": 5,
+      "governance": 1,
+      "compliance": 3
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2441
+  },
+  {
+    "filename": "FM Material Weak img11162018_0003.pdf",
+    "type": "pdf",
+    "pages": 64,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 16,
+      "risk": 15,
+      "control": 130,
+      "audit": 31,
+      "security": 12,
+      "governance": 53,
+      "process": 39,
+      "compliance": 8
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "Description",
+    "company": "had chartered",
+    "word_count": 7822
+  },
+  {
+    "filename": "FY 2016 CIO FISMA Metrics v1.0.pdf",
+    "type": "pdf",
+    "pages": 26,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 21,
+      "risk": 15,
+      "control": 12,
+      "audit": 10,
+      "security": 64,
+      "governance": 12,
+      "process": 7,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "Domain Signing Practices (ADSP)",
+    "company": null,
+    "word_count": 6414
+  },
+  {
+    "filename": "FY 2017 CIO FISMA Metrics- 508 Compliant.pdf",
+    "type": "pdf",
+    "pages": 27,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 21,
+      "risk": 16,
+      "control": 15,
+      "audit": 11,
+      "security": 58,
+      "governance": 10,
+      "process": 7,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 6892
+  },
+  {
+    "filename": "FY18 Non-Pay Funding Request thru CR_Dec 8th AJR-1.pdf",
+    "type": "pdf",
+    "pages": 8,
+    "classification": "Process",
+    "keywords": {
+      "audit": 1,
+      "governance": 2,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 497
+  },
+  {
+    "filename": "GENERAL_COBIT_2019_FAQ _v1.1 110718.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "control": 1,
+      "audit": 1,
+      "governance": 24,
+      "process": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1553
+  },
+  {
+    "filename": "Good KPI CoBIT & ISACA Gx23SDLCReview.pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 9,
+      "risk": 18,
+      "control": 31,
+      "audit": 100,
+      "security": 3,
+      "governance": 33,
+      "process": 18,
+      "compliance": 6
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3359
+  },
+  {
+    "filename": "google pm certificate notes.pdf",
+    "type": "pdf",
+    "pages": 137,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 12,
+      "risk": 43,
+      "control": 19,
+      "audit": 15,
+      "governance": 470,
+      "process": 181,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to make sure students don't have to miss school for simple health issues, like",
+    "word_count": 48882
+  },
+  {
+    "filename": "google pm certificate RLZURU88ZUM5.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {
+      "governance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 40
+  },
+  {
+    "filename": "GS150801_eGuide.pdf",
+    "type": "pdf",
+    "pages": 10,
+    "classification": "Procedure",
+    "keywords": {
+      "policy": 4,
+      "risk": 2,
+      "control": 4,
+      "audit": 4,
+      "governance": 3,
+      "process": 3,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "in compliance with local labor laws? D oes the factory comply with ISO 9001 and SA8000",
+    "word_count": 2992
+  },
+  {
+    "filename": "I-9 Form.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "control": 2,
+      "audit": 1,
+      "security": 7,
+      "governance": 1,
+      "process": 1,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2066
+  },
+  {
+    "filename": "IBM's IT Security Risk Assessment Methodology.pdf",
+    "type": "pdf",
+    "pages": 14,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "risk": 122,
+      "control": 43,
+      "audit": 13,
+      "security": 32,
+      "governance": 25,
+      "process": 22,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": "minimally. After increased numbers of frau d, though, there may be increased costs",
+    "word_count": 4060
+  },
+  {
+    "filename": "IPMP Tasks.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Unclassified",
+    "keywords": {
+      "audit": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 64
+  },
+  {
+    "filename": "ITGC Framework Project Charter 1.pdf",
+    "type": "pdf",
+    "pages": 53,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 16,
+      "risk": 16,
+      "control": 142,
+      "audit": 36,
+      "security": 13,
+      "governance": 58,
+      "process": 33,
+      "compliance": 8
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "Description",
+    "company": "had chartered",
+    "word_count": 8487
+  },
+  {
+    "filename": "Jan19 Word Doc Data Operation.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "audit": 2,
+      "governance": 2,
+      "process": 3
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 525
+  },
+  {
+    "filename": "Legacy System Retirement Projects KPI.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "risk": 3,
+      "audit": 2,
+      "process": 3,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 690
+  },
+  {
+    "filename": "Memo to AJR-0 reference Baseline Tier 1.pdf",
+    "type": "pdf",
+    "pages": 8,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 2,
+      "control": 7,
+      "governance": 5,
+      "process": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3010
+  },
+  {
+    "filename": "Multi Year Strategy & Artifacts.pdf",
+    "type": "pdf",
+    "pages": 10,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 2,
+      "risk": 2,
+      "audit": 4,
+      "governance": 11,
+      "process": 2,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 628
+  },
+  {
+    "filename": "OCP Field Team Final Report Draft (v2).pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 19,
+      "control": 4,
+      "audit": 8,
+      "governance": 2,
+      "process": 10,
+      "compliance": 16
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 2466
+  },
+  {
+    "filename": "OIG-ZAU-audit.pdf",
+    "type": "pdf",
+    "pages": 27,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 18,
+      "risk": 18,
+      "control": 72,
+      "audit": 54,
+      "security": 76,
+      "governance": 8,
+      "process": 20,
+      "compliance": 6
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": "compliance with security requirements and instituted mandatory reviews of contract and contractor personnel changes.",
+    "word_count": 8367
+  },
+  {
+    "filename": "Oracle Modern Data.pdf",
+    "type": "pdf",
+    "pages": 14,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 2,
+      "control": 1,
+      "audit": 1,
+      "security": 3,
+      "governance": 8,
+      "process": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": "Jean -Pierre Dijcks",
+    "company": null,
+    "word_count": 4180
+  },
+  {
+    "filename": "palo alto certificate GTA3MD24K7CB.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {
+      "security": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 50
+  },
+  {
+    "filename": "Practical-IT-Policies-and-Procedures.pdf",
+    "type": "pdf",
+    "pages": 113,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 448,
+      "risk": 36,
+      "control": 6,
+      "audit": 45,
+      "security": 77,
+      "governance": 32,
+      "process": 106,
+      "compliance": 35
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "Stephen Page   http://www.companymanuals.com/index.htm",
+    "company": "IT policies and procedures (P&P). Included in the",
+    "word_count": 30846
+  },
+  {
+    "filename": "Program Budget.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {},
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 128
+  },
+  {
+    "filename": "Raw Data File SS112117.pdf",
+    "type": "pdf",
+    "pages": 13,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 4,
+      "audit": 1,
+      "governance": 7
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1621
+  },
+  {
+    "filename": "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
+    "type": "pdf",
+    "pages": 13,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 13,
+      "risk": 100,
+      "control": 30,
+      "audit": 13,
+      "governance": 15,
+      "process": 25,
+      "compliance": 8
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3155
+  },
+  {
+    "filename": "SCM processes tier diagram.pdf",
+    "type": "pdf",
+    "pages": 24,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 8,
+      "risk": 1,
+      "control": 3,
+      "audit": 19,
+      "governance": 250,
+      "process": 202,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": "of the 1999 book Going",
+    "company": "processes is",
+    "word_count": 13918
+  },
+  {
+    "filename": "server migration physical to virtual.pdf",
+    "type": "pdf",
+    "pages": 4,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "risk": 1,
+      "control": 1,
+      "security": 8,
+      "governance": 4,
+      "process": 2,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1955
+  },
+  {
+    "filename": "Setting up EDW Oracle Procedures.pdf",
+    "type": "pdf",
+    "pages": 146,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 23,
+      "risk": 2,
+      "control": 52,
+      "audit": 21,
+      "security": 69,
+      "governance": 18,
+      "process": 84,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": "Michelle Bird, Paul Lane",
+    "company": "retrieves all its statistical reports from a flat file named",
+    "word_count": 42732
+  },
+  {
+    "filename": "Simple Budget Worksheet_0.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {},
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 23
+  },
+  {
+    "filename": "SLA Service Specific Terms.pdf",
+    "type": "pdf",
+    "pages": 16,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 14,
+      "control": 4,
+      "audit": 2,
+      "security": 11,
+      "governance": 26,
+      "process": 11
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 12159
+  },
+  {
+    "filename": "spp Practical-IT-Policies-and-Procedures.pdf",
+    "type": "pdf",
+    "pages": 113,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 448,
+      "risk": 36,
+      "control": 6,
+      "audit": 45,
+      "security": 77,
+      "governance": 32,
+      "process": 106,
+      "compliance": 35
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": "Stephen Page   http://www.companymanuals.com/index.htm",
+    "company": "IT policies and procedures (P&P). Included in the",
+    "word_count": 30846
+  },
+  {
+    "filename": "STAMP.pdf",
+    "type": "pdf",
+    "pages": 9,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 7,
+      "risk": 4,
+      "control": 13,
+      "audit": 1,
+      "security": 5,
+      "governance": 12,
+      "process": 6,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": "documents. What has finally come together with Office 365 is the tight integration between all the",
+    "company": "to turn to when you want to improve your software test and quality",
+    "word_count": 3032
+  },
+  {
+    "filename": "Swim Lane 31171.pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Unclassified",
+    "keywords": {},
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 361
+  },
+  {
+    "filename": "Systems Flight powerpoint Dec23ss (Submited).pdf",
+    "type": "pdf",
+    "pages": 5,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 2,
+      "control": 4,
+      "governance": 9,
+      "process": 2,
+      "compliance": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 245
+  },
+  {
+    "filename": "TECHNICAL REQUIREMENTS FOR DIVESTMENT OF ENROUTE AIRSPACE.pdf",
+    "type": "pdf",
+    "pages": 8,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 3,
+      "risk": 1,
+      "control": 5,
+      "audit": 13,
+      "governance": 7,
+      "process": 6,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3058
+  },
+  {
+    "filename": "The COOP initiative was launched in 2016.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Process",
+    "keywords": {
+      "governance": 6,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1126
+  },
+  {
+    "filename": "The FAA ATOC initiative began its initial genesis in 2016.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "governance": 3,
+      "process": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 613
+  },
+  {
+    "filename": "The_Microsoft_Modern_Data_Warehouse_White_Paper.pdf",
+    "type": "pdf",
+    "pages": 26,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "risk": 1,
+      "security": 3,
+      "governance": 10,
+      "process": 15,
+      "compliance": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "sought to increase its data warehouse",
+    "word_count": 6793
+  },
+  {
+    "filename": "TOCO Cost Management Plan.pdf",
+    "type": "pdf",
+    "pages": 8,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 8,
+      "control": 10,
+      "audit": 3,
+      "governance": 21,
+      "process": 8,
+      "compliance": 5
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1435
+  },
+  {
+    "filename": "TOCO Management Plan-February 23-2016 .pdf",
+    "type": "pdf",
+    "pages": 74,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 54,
+      "risk": 66,
+      "control": 60,
+      "audit": 22,
+      "governance": 267,
+      "process": 87,
+      "compliance": 52
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 14514
+  },
+  {
+    "filename": "TOCO Schedule Management Plan.pdf",
+    "type": "pdf",
+    "pages": 8,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 6,
+      "risk": 1,
+      "control": 8,
+      "audit": 3,
+      "governance": 20,
+      "process": 12,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1597
+  },
+  {
+    "filename": "TOCO-CMlog.pdf",
+    "type": "pdf",
+    "pages": 3,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 20,
+      "control": 31,
+      "audit": 15,
+      "governance": 5,
+      "process": 1,
+      "compliance": 14
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 3435
+  },
+  {
+    "filename": "tor Best Practices for MITRE ATTCK Mapping.pdf",
+    "type": "pdf",
+    "pages": 20,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 7,
+      "risk": 8,
+      "control": 17,
+      "audit": 10,
+      "security": 18,
+      "governance": 1,
+      "process": 23,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": "Ltd'\"; sid:1; rev:1;",
+    "word_count": 6711
+  },
+  {
+    "filename": "TRM's Security Compliance Tracebility Matrix   09-07-07 AAAAAAAAA.pdf",
+    "type": "pdf",
+    "pages": 759,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 285,
+      "risk": 63,
+      "control": 173,
+      "audit": 62,
+      "security": 165,
+      "governance": 462,
+      "process": 137,
+      "compliance": 230
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 27262
+  },
+  {
+    "filename": "TSCreditCardInterLink_4365.pdf",
+    "type": "pdf",
+    "pages": 56,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 6,
+      "control": 16,
+      "audit": 19,
+      "security": 21,
+      "process": 29
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": "ized amount.  Si nce a Voi d transacti on",
+    "company": "uses.",
+    "word_count": 14578
+  },
+  {
+    "filename": "UAS Integration Program.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Policy",
+    "keywords": {
+      "risk": 2,
+      "security": 3,
+      "governance": 1,
+      "compliance": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 459
+  },
+  {
+    "filename": "Visio-Org Chart_12 07 2016_High Level.pdf",
+    "type": "pdf",
+    "pages": 1,
+    "classification": "Unclassified",
+    "keywords": {},
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 130
+  },
+  {
+    "filename": "Yip 2018 PM HLSS I.S.A.DLC GRC CCSI.pdf",
+    "type": "pdf",
+    "pages": 2,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 10,
+      "risk": 17,
+      "control": 9,
+      "audit": 2,
+      "security": 1,
+      "governance": 22,
+      "process": 9,
+      "compliance": 10
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1207
+  },
+  {
+    "filename": "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
+    "type": "pdf",
+    "pages": 27,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 52,
+      "risk": 35,
+      "control": 49,
+      "audit": 23,
+      "security": 146,
+      "governance": 149,
+      "process": 75,
+      "compliance": 17
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to help achieve the company\u2019s goals and objectives. It also highlights the organizational and",
+    "word_count": 9489
+  },
+  {
+    "filename": "111 COBIT4.1-executive_summary-membership.docx",
+    "type": "docx",
+    "pages": 154,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 25,
+      "risk": 33,
+      "control": 181,
+      "audit": 15,
+      "security": 29,
+      "governance": 169,
+      "process": 144,
+      "compliance": 15
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 11456
+  },
+  {
+    "filename": "452019 WIP vp COBIT Word Summary xout.docx",
+    "type": "docx",
+    "pages": 455,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 634,
+      "risk": 92,
+      "control": 114,
+      "audit": 84,
+      "security": 392,
+      "governance": 77,
+      "process": 74,
+      "compliance": 82
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to risks including virus attacks, compromise of network systems and services, and legal issues.",
+    "word_count": 33265
+  },
+  {
+    "filename": "472019 WIP vp summary xout (start).docx",
+    "type": "docx",
+    "pages": 456,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 634,
+      "risk": 93,
+      "control": 114,
+      "audit": 84,
+      "security": 392,
+      "governance": 77,
+      "process": 74,
+      "compliance": 83
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to risks including virus attacks, compromise of network systems and services, and legal issues.",
+    "word_count": 33297
+  },
+  {
+    "filename": "472019 WIP vp summary xout (submitted completed).docx",
+    "type": "docx",
+    "pages": 164,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 219,
+      "risk": 46,
+      "control": 65,
+      "audit": 52,
+      "security": 161,
+      "governance": 35,
+      "process": 33,
+      "compliance": 26
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "Inappropriate use risks virus attacks",
+    "word_count": 10886
+  },
+  {
+    "filename": "AML img11222018_0001.docx",
+    "type": "docx",
+    "pages": 23,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 45,
+      "risk": 32,
+      "control": 3,
+      "audit": 19,
+      "governance": 3,
+      "process": 23,
+      "compliance": 18
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1798
+  },
+  {
+    "filename": "Change Management 1 img12172018_0001.docx",
+    "type": "docx",
+    "pages": 146,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 105,
+      "risk": 61,
+      "control": 15,
+      "audit": 29,
+      "security": 2,
+      "governance": 100,
+      "process": 26,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "decisions, activities or",
+    "word_count": 10330
+  },
+  {
+    "filename": "Change Management Ticket img11212018_0001.docx",
+    "type": "docx",
+    "pages": 7,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 1,
+      "risk": 3,
+      "control": 5,
+      "audit": 7,
+      "governance": 4,
+      "process": 5
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 560
+  },
+  {
+    "filename": "citi cde img11162018_0001.docx",
+    "type": "docx",
+    "pages": 7,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 9,
+      "control": 2,
+      "audit": 1,
+      "governance": 5,
+      "process": 5,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 689
+  },
+  {
+    "filename": "Configuration Management img11212018_0002.docx",
+    "type": "docx",
+    "pages": 97,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 41,
+      "risk": 3,
+      "control": 54,
+      "audit": 17,
+      "governance": 62,
+      "process": 44,
+      "compliance": 13
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 7044
+  },
+  {
+    "filename": "Data Operation img11202018_0002.docx",
+    "type": "docx",
+    "pages": 82,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 17,
+      "risk": 8,
+      "control": 11,
+      "audit": 11,
+      "governance": 17,
+      "process": 72,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 5885
+  },
+  {
+    "filename": "Database Security img11202018_0001.docx",
+    "type": "docx",
+    "pages": 80,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 9,
+      "risk": 4,
+      "control": 12,
+      "audit": 23,
+      "security": 104,
+      "governance": 20,
+      "process": 50,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 6088
+  },
+  {
+    "filename": "img11162018_0001.docx",
+    "type": "docx",
+    "pages": 7,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 9,
+      "control": 2,
+      "audit": 1,
+      "governance": 5,
+      "process": 5,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 689
+  },
+  {
+    "filename": "img11162018_0002.docx",
+    "type": "docx",
+    "pages": 11,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 16,
+      "risk": 3,
+      "control": 7,
+      "audit": 2,
+      "governance": 7,
+      "process": 6,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 832
+  },
+  {
+    "filename": "img11162018_0003.docx",
+    "type": "docx",
+    "pages": 80,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 14,
+      "risk": 14,
+      "control": 97,
+      "audit": 29,
+      "security": 8,
+      "governance": 56,
+      "process": 24,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "had chartered and funded an initiative focused",
+    "word_count": 5644
+  },
+  {
+    "filename": "img12172018_0001 cm.docx",
+    "type": "docx",
+    "pages": 146,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 105,
+      "risk": 61,
+      "control": 15,
+      "audit": 29,
+      "security": 2,
+      "governance": 100,
+      "process": 26,
+      "compliance": 9
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "decisions, activities or",
+    "word_count": 10330
+  },
+  {
+    "filename": "Infotech Template Merge summary xout (1-29).docx",
+    "type": "docx",
+    "pages": 357,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 442,
+      "risk": 87,
+      "control": 99,
+      "audit": 75,
+      "security": 332,
+      "governance": 60,
+      "process": 56,
+      "compliance": 70
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "Inappropriate use risks virus attacks",
+    "word_count": 25658
+  },
+  {
+    "filename": "Interview a Program Manager (2).docx",
+    "type": "docx",
+    "pages": 6,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "governance": 3,
+      "process": 4
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 490
+  },
+  {
+    "filename": "ITGC Framework Project Charter.docx",
+    "type": "docx",
+    "pages": 80,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 14,
+      "risk": 14,
+      "control": 97,
+      "audit": 29,
+      "security": 8,
+      "governance": 56,
+      "process": 24,
+      "compliance": 4
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "had chartered and funded an initiative focused",
+    "word_count": 5644
+  },
+  {
+    "filename": "Migration.docx",
+    "type": "docx",
+    "pages": 56,
+    "classification": "Procedure",
+    "keywords": {
+      "policy": 1,
+      "risk": 1,
+      "control": 1,
+      "security": 2,
+      "governance": 2,
+      "process": 18
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 4438
+  },
+  {
+    "filename": "Table of Contents.docx",
+    "type": "docx",
+    "pages": 130,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "policy": 3,
+      "control": 33,
+      "audit": 11,
+      "security": 5,
+      "governance": 28,
+      "process": 4,
+      "compliance": 1
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": true
+    },
+    "author": null,
+    "company": null,
+    "word_count": 9108
+  },
+  {
+    "filename": "The COOP initiative was launched in 2016.docx",
+    "type": "docx",
+    "pages": 14,
+    "classification": "Process",
+    "keywords": {
+      "governance": 6,
+      "process": 1
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1126
+  },
+  {
+    "filename": "The FAA ATOC initiative began its initial genesis in 2016.docx",
+    "type": "docx",
+    "pages": 7,
+    "classification": "Hybrid (Process/Procedure)",
+    "keywords": {
+      "governance": 3,
+      "process": 3
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 613
+  },
+  {
+    "filename": "Yip 2018 PM HLSS I.S.A.DLC GRC CCSI.docx",
+    "type": "docx",
+    "pages": 15,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 11,
+      "risk": 17,
+      "control": 10,
+      "audit": 2,
+      "security": 1,
+      "governance": 25,
+      "process": 9,
+      "compliance": 10
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": true,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 1049
+  },
+  {
+    "filename": "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx",
+    "type": "docx",
+    "pages": 109,
+    "classification": "Policy",
+    "keywords": {
+      "policy": 41,
+      "risk": 32,
+      "control": 42,
+      "audit": 22,
+      "security": 141,
+      "governance": 131,
+      "process": 51,
+      "compliance": 13
+    },
+    "structure": {
+      "has_introduction": true,
+      "has_conclusion": true,
+      "has_signoff": true,
+      "has_author": true
+    },
+    "author": null,
+    "company": "to help achieve the company\u2019s goals and objectives. It also highlights the organizational and infrastructural form IT is to take in order to achieve the optimal results and to generate the most benefits from the use of IT. The following table lists the IT processes contained in the Planning and Organization domain.",
+    "word_count": 7811
+  },
+  {
+    "filename": "zoom.docx",
+    "type": "docx",
+    "pages": 4,
+    "classification": "Hybrid",
+    "keywords": {
+      "policy": 3,
+      "control": 7,
+      "security": 11,
+      "governance": 20,
+      "process": 2
+    },
+    "structure": {
+      "has_introduction": false,
+      "has_conclusion": false,
+      "has_signoff": false,
+      "has_author": false
+    },
+    "author": null,
+    "company": null,
+    "word_count": 311
+  }
+]
