@@ -9,72 +9,72 @@
     "results": [
       {
         "question": "What are the top 5 compliance risks identified in these documents?",
-        "answer": "Based on the provided context, I can identify some compliance risks mentioned across the different sources:\n\n1. **Software licensure compliance** (mentioned in Practical-IT-Policies-and-Procedures.pdf and SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf)\n2. **Compliance with laws and regulations** (mentioned in FM Material Weak img11162018_0003.pdf)\n\nHowever, I couldn't find a clear list of the top 5 compliance risks identified in these documents. The sources mention various aspects related to risk management, such as:\n\n* Business impact\n* Revenue loss or profit loss\n* Safety loss\n* Time loss for lack of access\n* Compliance authority exceptions\n\nBut without a specific ranking or prioritization, it's challenging to determine the top 5 compliance risks.\n\nIf I had to make an educated guess based on the frequency and emphasis in the provided context, I would suggest the following top 5 compliance risks:\n\n1. **Software licensure compliance**\n2. **Compliance with laws and regulations**\n3. **Data integrity** (mentioned in FM Material Weak img11162018_0003.pdf)\n4. **Security** (mentioned in FM Material Weak img11162018_0003.pdf)\n5. **Regulatory compliance** (implied by the mention of various standards and criteria, such as COBIT, ITSEC, Common Criteria, and ISO/IEC 15408:1999)\n\nPlease note that this is an educated guess, and I would recommend consulting a GRC expert or conducting a thorough risk assessment to determine the actual top compliance risks for your organization.",
+        "answer": "Based on the provided context, I can identify some compliance risks mentioned across the different sources:\n\n1. **Software licensure compliance** (mentioned in grc_documents_phase4_085 and grc_documents_phase4_088)\n2. **Compliance with laws and regulations** (mentioned in grc_documents_phase4_064)\n\nHowever, I couldn't find a clear list of the top 5 compliance risks identified in these documents. The sources mention various aspects related to risk management, such as:\n\n* Business impact\n* Revenue loss or profit loss\n* Safety loss\n* Time loss for lack of access\n* Compliance authority exceptions\n\nBut without a specific ranking or prioritization, it's challenging to determine the top 5 compliance risks.\n\nIf I had to make an educated guess based on the frequency and emphasis in the provided context, I would suggest the following top 5 compliance risks:\n\n1. **Software licensure compliance**\n2. **Compliance with laws and regulations**\n3. **Data integrity** (mentioned in grc_documents_phase4_064)\n4. **Security** (mentioned in grc_documents_phase4_064)\n5. **Regulatory compliance** (implied by the mention of various standards and criteria, such as COBIT, ITSEC, Common Criteria, and ISO/IEC 15408:1999)\n\nPlease note that this is an educated guess, and I would recommend consulting a GRC expert or conducting a thorough risk assessment to determine the actual top compliance risks for your organization.",
         "answer_length": 1507,
         "response_time": 15.78012752532959,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "Practical-IT-Policies-and-Procedures.pdf",
-          "spp Practical-IT-Policies-and-Procedures.pdf",
-          "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
-          "FM Material Weak img11162018_0003.pdf"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_085",
+          "grc_documents_phase4_094",
+          "grc_documents_phase4_088",
+          "grc_documents_phase4_064"
         ]
       },
       {
         "question": "Which documents discuss security controls?",
-        "answer": "Based on the provided context, the following documents discuss security controls:\n\n1. COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf\n2. 472019 WIP vp summary xout (submitted completed).docx\n3. Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf\n4. Yip SUMM 111 COBIT4.1-executive_summary-membership.docx",
+        "answer": "Based on the provided context, the following documents discuss security controls:\n\n1. grc_documents_phase4_035\n2. grc_documents_phase4_116\n3. grc_documents_phase4_112\n4. grc_documents_phase4_136",
         "answer_length": 303,
         "response_time": 1.1084625720977783,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_112",
+          "grc_documents_phase4_136"
         ]
       },
       {
         "question": "What is the recommended approach for segregation of duties?",
-        "answer": "Based on the provided context from GRC documents, the recommended approaches for segregation of duties are:\n\n1. **Separation of Duties**: Separate duties of individuals (Source: Infotech Template Merge summary xout (1-29).docx)\n2. Implement separation of duties through assigned information asset access authorizations (Source: 452019 WIP vp COBIT Word Summary xout.docx)\n3. Segregation of duties is implemented, as appropriate, to prevent fraud & misuse (Source: 472019 WIP vp summary xout (start).docx and Infotech Template Merge summary xout (1-29).docx)\n\nThese approaches aim to ensure that no single individual has too much control or access, thereby reducing the risk of unauthorized activities or misuses.",
+        "answer": "Based on the provided context from GRC documents, the recommended approaches for segregation of duties are:\n\n1. **Separation of Duties**: Separate duties of individuals (Source: grc_documents_phase4_128)\n2. Implement separation of duties through assigned information asset access authorizations (Source: grc_documents_phase4_114)\n3. Segregation of duties is implemented, as appropriate, to prevent fraud & misuse (Source: grc_documents_phase4_115 and grc_documents_phase4_128)\n\nThese approaches aim to ensure that no single individual has too much control or access, thereby reducing the risk of unauthorized activities or misuses.",
         "answer_length": 712,
         "response_time": 1.6954293251037598,
         "num_sources": 5,
         "sources": [
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx"
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114"
         ]
       },
       {
         "question": "How do these documents address regulatory compliance?",
-        "answer": "Based on the provided context, here's how the documents address regulatory compliance:\n\n1. **COBIT structure.pdf**: This document mentions \"ME3 Ensure Regulatory Compliance\" as one of its components.\n2. **472019 WIP vp summary xout (submitted completed).docx**: This document contains a table with classification questions and ratings. The questions related to regulatory compliance are rated as \"Regulated\", indicating that they require special handling or protection due to their sensitive nature.\n3. **452019 WIP vp COBIT Word Summary xout.docx** and **472019 WIP vp summary xout (start).docx**: These documents both mention that even though a cloud computing vendor is managing the data, the user is still responsible for ensuring compliance with regulations governing data handling, including privacy and data retention.\n4. **COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf**: This document provides an overview of compliance, stating that relevant legal requirements should be identified and followed, unlawful acts (e.g., data protection acts) should be avoided, and compliance with the security policy should be ensured through periodic reviews.\n\nIn summary, these documents address regulatory compliance by:\n\n* Identifying it as a key component of governance (COBIT structure.pdf)\n* Classifying sensitive information based on its potential impact on regulatory compliance (472019 WIP vp summary xout (submitted completed).docx)\n* Emphasizing the user's responsibility for ensuring compliance with regulations, even when using cloud computing vendors (452019 WIP vp COBIT Word Summary xout.docx and 472019 WIP vp summary xout (start).docx)\n* Outlining best practices for ensuring compliance with legal requirements and security policies (COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf)",
+        "answer": "Based on the provided context, here's how the documents address regulatory compliance:\n\n1. **grc_documents_phase4_032**: This document mentions \"ME3 Ensure Regulatory Compliance\" as one of its components.\n2. **grc_documents_phase4_116**: This document contains a table with classification questions and ratings. The questions related to regulatory compliance are rated as \"Regulated\", indicating that they require special handling or protection due to their sensitive nature.\n3. **grc_documents_phase4_114** and **grc_documents_phase4_115**: These documents both mention that even though a cloud computing vendor is managing the data, the user is still responsible for ensuring compliance with regulations governing data handling, including privacy and data retention.\n4. **grc_documents_phase4_035**: This document provides an overview of compliance, stating that relevant legal requirements should be identified and followed, unlawful acts (e.g., data protection acts) should be avoided, and compliance with the security policy should be ensured through periodic reviews.\n\nIn summary, these documents address regulatory compliance by:\n\n* Identifying it as a key component of governance (grc_documents_phase4_032)\n* Classifying sensitive information based on its potential impact on regulatory compliance (grc_documents_phase4_116)\n* Emphasizing the user's responsibility for ensuring compliance with regulations, even when using cloud computing vendors (grc_documents_phase4_114 and grc_documents_phase4_115)\n* Outlining best practices for ensuring compliance with legal requirements and security policies (grc_documents_phase4_035)",
         "answer_length": 1786,
         "response_time": 3.5699870586395264,
         "num_sources": 5,
         "sources": [
-          "COBIT structure.pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf"
+          "grc_documents_phase4_032",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_035"
         ]
       },
       {
         "question": "Summarize the GRC framework across all documents.",
-        "answer": "Based on the provided context, I'll summarize the GRC framework as follows:\n\n**Governance**\n\n* Businesses/Regions are responsible for ensuring documentation is complete and current (Source: citi cde img11162018_0001.pdf)\n* Submitting documentation that clearly describes the methodology used to produce projections (Source: 2022-dfast-instructions.pdf)\n\n**Risk Management**\n\n* Conduct root cause analysis (Sources: citi cde img11162018_0001.pdf, img11162018_0002.docx)\n* Execute remediation plans (Sources: citi cde img11162018_0001.pdf, img11162018_0002.docx)\n* Ensure closure (Sources: citi cde img11162018_0001.pdf, img11162018_0002.docx)\n\n**Compliance**\n\n* Mapping source system data fields to GCBC critical data elements (Source: citi cde img11162018_0001.pdf)\n* Pooling and segmenting source system data into portfolios (Source: citi cde img11162018_0001.pdf)\n* Documenting the end-to-end process from data acquisition through data manipulation to GCBC (Source: citi cde img11162018_0001.pdf)\n\n**Internal Controls**\n\n* The framework includes a description of what happens when users click on certain text, such as \"Internal Controls\" or \"Unification Area\", which provides a brief description (Source: DEMO Requirements.pdf)\n* Users can scroll left and right to view the entire Framework, zoom in and out, and access sample reports (Source: DEMO Requirements.pdf)\n\nPlease note that this summary is based on the provided context and might not be an exhaustive representation of the GRC framework. If there are any missing or unclear aspects, please let me know!",
+        "answer": "Based on the provided context, I'll summarize the GRC framework as follows:\n\n**Governance**\n\n* Businesses/Regions are responsible for ensuring documentation is complete and current (Source: grc_documents_phase4_028)\n* Submitting documentation that clearly describes the methodology used to produce projections (Source: grc_documents_phase4_005)\n\n**Risk Management**\n\n* Conduct root cause analysis (Sources: grc_documents_phase4_028, grc_documents_phase4_125)\n* Execute remediation plans (Sources: grc_documents_phase4_028, grc_documents_phase4_125)\n* Ensure closure (Sources: grc_documents_phase4_028, grc_documents_phase4_125)\n\n**Compliance**\n\n* Mapping source system data fields to GCBC critical data elements (Source: grc_documents_phase4_028)\n* Pooling and segmenting source system data into portfolios (Source: grc_documents_phase4_028)\n* Documenting the end-to-end process from data acquisition through data manipulation to GCBC (Source: grc_documents_phase4_028)\n\n**Internal Controls**\n\n* The framework includes a description of what happens when users click on certain text, such as \"Internal Controls\" or \"Unification Area\", which provides a brief description (Source: grc_documents_phase4_044)\n* Users can scroll left and right to view the entire Framework, grc_documents_phase4_137 in and out, and access sample reports (Source: grc_documents_phase4_044)\n\nPlease note that this summary is based on the provided context and might not be an exhaustive representation of the GRC framework. If there are any missing or unclear aspects, please let me know!",
         "answer_length": 1565,
         "response_time": 3.6485588550567627,
         "num_sources": 5,
         "sources": [
-          "DEMO Requirements.pdf",
-          "citi cde img11162018_0001.pdf",
-          "img11162018_0002.docx",
-          "2022-dfast-instructions.pdf",
-          "2022-dfast-instructions.pdf"
+          "grc_documents_phase4_044",
+          "grc_documents_phase4_028",
+          "grc_documents_phase4_125",
+          "grc_documents_phase4_005",
+          "grc_documents_phase4_005"
         ]
       }
     ]
@@ -89,30 +89,30 @@
     "results": [
       {
         "question": "What are the top 5 compliance risks identified in these documents?",
-        "answer": " Based on the provided context, the following are some compliance risks that can be identified across the documents:\n\n1. Non-compliance with IT security standards such as COBIT, 42US Orange Book TCSEC (1985), UK Confidence Levels (1989), German Criteria, French Criteria, Canadian Criteria (1993), Federal Criteria (1993), ITSEC (1991), Common Criteria v1.0 (1996), Common Criteria v2.0 (1998), Common Criteria v2.1 (1999), and ISO/IEC 15408:1999.\n\n2. Non-compliance with software licensing regulations, as mentioned in \"Practical-IT-Policies-and-Procedures.pdf\" and \"spp Practical-IT-Policies-and-Procedures.pdf\".\n\n3. Potential impact of compliance deviations, which includes revenue loss, profit loss, safety loss, time loss for lack of access, as mentioned in the \"SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf\".\n\n4. Threats to data integrity, security, availability, privacy, and compliance with laws and regulations, as mentioned in the \"FM Material Weak img11162018_0003.pdf\".\n\n5. The risk associated with not having adequate policies and procedures in place for various areas of the business, which could lead to potential issues or non-compliance (implied from the context in \"Practical-IT-Policies-and-Procedures.pdf\" and \"spp Practical-IT-Policies-and-Procedures.pdf\").",
+        "answer": " Based on the provided context, the following are some compliance risks that can be identified across the documents:\n\n1. Non-compliance with IT security standards such as COBIT, 42US Orange Book TCSEC (1985), UK Confidence Levels (1989), German Criteria, French Criteria, Canadian Criteria (1993), Federal Criteria (1993), ITSEC (1991), Common Criteria v1.0 (1996), Common Criteria v2.0 (1998), Common Criteria v2.1 (1999), and ISO/IEC 15408:1999.\n\n2. Non-compliance with software licensing regulations, as mentioned in \"grc_documents_phase4_085\" and \"grc_documents_phase4_094\".\n\n3. Potential impact of compliance deviations, which includes revenue loss, profit loss, safety loss, time loss for lack of access, as mentioned in the \"grc_documents_phase4_088\".\n\n4. Threats to data integrity, security, availability, privacy, and compliance with laws and regulations, as mentioned in the \"grc_documents_phase4_064\".\n\n5. The risk associated with not having adequate policies and procedures in place for various areas of the business, which could lead to potential issues or non-compliance (implied from the context in \"grc_documents_phase4_085\" and \"grc_documents_phase4_094\").",
         "answer_length": 1300,
         "response_time": 10.903795003890991,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "Practical-IT-Policies-and-Procedures.pdf",
-          "spp Practical-IT-Policies-and-Procedures.pdf",
-          "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
-          "FM Material Weak img11162018_0003.pdf"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_085",
+          "grc_documents_phase4_094",
+          "grc_documents_phase4_088",
+          "grc_documents_phase4_064"
         ]
       },
       {
         "question": "Which documents discuss security controls?",
-        "answer": " The documents that discuss security controls are \"COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf\" and \"472019 WIP vp summary xout (submitted completed).docx\". In the first document, it is mentioned that a set of security-related controls must be defined, and guidance is provided to implement these controls. In the second document, a list of confidential and public information is given, which can be considered as part of the security controls.",
+        "answer": " The documents that discuss security controls are \"grc_documents_phase4_035\" and \"grc_documents_phase4_116\". In the first document, it is mentioned that a set of security-related controls must be defined, and guidance is provided to implement these controls. In the second document, a list of confidential and public information is given, which can be considered as part of the security controls.",
         "answer_length": 444,
         "response_time": 1.0857932567596436,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_112",
+          "grc_documents_phase4_136"
         ]
       },
       {
@@ -122,39 +122,39 @@
         "response_time": 0.8616538047790527,
         "num_sources": 5,
         "sources": [
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx"
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114"
         ]
       },
       {
         "question": "How do these documents address regulatory compliance?",
-        "answer": " The provided documents address regulatory compliance in several ways:\n\n1. From the COBIT structure, it is clear that ensuring regulatory compliance (ME3) and providing IT governance (ME4) are two key objectives. This suggests that the focus is on establishing and maintaining a framework for managing IT in a way that aligns with legal requirements and promotes effective governance.\n\n2. The information classification questions from the 472019 WIP vp summary xout document indicate that certain types of data, such as those containing details about an individual person, pre-release financial details, or confidential non-public intellectual property, are classified as \"Regulated.\" This implies that these types of data are subject to specific regulations and require special handling.\n\n3. Both the 452019 WIP vp COBIT Word Summary xout and the 472019 WIP vp summary xout (start) documents emphasize that even when a cloud computing vendor is managing data, the user remains responsible for ensuring compliance with any regulations governing the handling of data. This underscores the importance of understanding and adhering to relevant legal requirements, particularly in the context of outsourced IT services.\n\n4. Lastly, from the COBIT-Mapping-Overview-2nd-Ed-3-2006 document, it is stated that relevant legal requirements should be identified and followed, unlawful acts (e.g., data protection acts) should be avoided, and compliance with the security policy should be ensured by periodic reviews. This further emphasizes the importance of understanding and adhering to regulatory requirements in IT governance.\n\nIn summary, these documents address regulatory compliance by establishing a framework for managing IT that aligns with legal requirements, classifying certain types of data as subject to specific regulations, emphasizing the user's responsibility for compliance when outsourcing IT services, and outlining the need for periodic reviews to ensure compliance with security policies.",
+        "answer": " The provided documents address regulatory compliance in several ways:\n\n1. From the grc_documents_phase4_032, it is clear that ensuring regulatory compliance (ME3) and providing IT governance (ME4) are two key objectives. This suggests that the focus is on establishing and maintaining a framework for managing IT in a way that aligns with legal requirements and promotes effective governance.\n\n2. The information classification questions from the 472019 WIP vp summary xout document indicate that certain types of data, such as those containing details about an individual person, pre-release financial details, or confidential non-public intellectual property, are classified as \"Regulated.\" This implies that these types of data are subject to specific regulations and require special handling.\n\n3. Both the grc_documents_phase4_114 and the grc_documents_phase4_115 documents emphasize that even when a cloud computing vendor is managing data, the user remains responsible for ensuring compliance with any regulations governing the handling of data. This underscores the importance of understanding and adhering to relevant legal requirements, particularly in the context of outsourced IT services.\n\n4. Lastly, from the COBIT-Mapping-Overview-2nd-Ed-3-2006 document, it is stated that relevant legal requirements should be identified and followed, unlawful acts (e.g., data protection acts) should be avoided, and compliance with the security policy should be ensured by periodic reviews. This further emphasizes the importance of understanding and adhering to regulatory requirements in IT governance.\n\nIn summary, these documents address regulatory compliance by establishing a framework for managing IT that aligns with legal requirements, classifying certain types of data as subject to specific regulations, emphasizing the user's responsibility for compliance when outsourcing IT services, and outlining the need for periodic reviews to ensure compliance with security policies.",
         "answer_length": 2001,
         "response_time": 3.5427560806274414,
         "num_sources": 5,
         "sources": [
-          "COBIT structure.pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf"
+          "grc_documents_phase4_032",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_035"
         ]
       },
       {
         "question": "Summarize the GRC framework across all documents.",
-        "answer": " The GRC framework, as outlined in the provided documents, consists of several key components:\n\n1. **User Interface**: The framework allows users to click on specific text (such as Internal Controls, Unification Area, Risk Management, etc.) to view brief descriptions and navigate through the entire Framework by scrolling left or right. Users can also zoom in and out for better visibility. Additionally, a \"Sample Reports\" button is provided for users to access sample reports.\n\n2. **Data Mapping and Segmentation**: Businesses/Regions are responsible for creating and maintaining documentation that details how source system data fields are mapped to critical data elements, how the data is pooled and segmented into portfolios, and the end-to-end process from data acquisition through data manipulation to the final destination (GCBC in some documents).\n\n3. **Root Cause Analysis, Remediation, and Closure**: This involves identifying the root cause of issues, executing remediation plans, and ensuring closure. This process is repeated for various contexts across different documents.\n\n4. **Projections and Documentation**: The Bank is required to submit documentation that clearly describes the methodology used to produce projections for various parts of the Summary Schedule (Income Statement, Balance Sheet, Capital Statements, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue). The documentation should also detail how macroeconomic factors are translated into projections.\n\n5. **Summary Schedule**: This is a document containing instructions for the DF AST-14A Summary Schedule. The schedule includes data collection worksheets related to Income Statement, Balance Sheet, Capital Statements, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue (PPNR). Supporting documentation is also required for this schedule.\n\nOverall, the GRC framework emphasizes clear communication, thorough documentation, data management, and problem-solving processes to ensure compliance and effective operations.",
+        "answer": " The GRC framework, as outlined in the provided documents, consists of several key components:\n\n1. **User Interface**: The framework allows users to click on specific text (such as Internal Controls, Unification Area, Risk Management, etc.) to view brief descriptions and navigate through the entire Framework by scrolling left or right. Users can also grc_documents_phase4_137 in and out for better visibility. Additionally, a \"Sample Reports\" button is provided for users to access sample reports.\n\n2. **Data Mapping and Segmentation**: Businesses/Regions are responsible for creating and maintaining documentation that details how source system data fields are mapped to critical data elements, how the data is pooled and segmented into portfolios, and the end-to-end process from data acquisition through data manipulation to the final destination (GCBC in some documents).\n\n3. **Root Cause Analysis, Remediation, and Closure**: This involves identifying the root cause of issues, executing remediation plans, and ensuring closure. This process is repeated for various contexts across different documents.\n\n4. **Projections and Documentation**: The Bank is required to submit documentation that clearly describes the methodology used to produce projections for various parts of the Summary Schedule (Income Statement, Balance Sheet, Capital Statements, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue). The documentation should also detail how macroeconomic factors are translated into projections.\n\n5. **Summary Schedule**: This is a document containing instructions for the DF AST-14A Summary Schedule. The schedule includes data collection worksheets related to Income Statement, Balance Sheet, Capital Statements, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue (PPNR). Supporting documentation is also required for this schedule.\n\nOverall, the GRC framework emphasizes clear communication, thorough documentation, data management, and problem-solving processes to ensure compliance and effective operations.",
         "answer_length": 2106,
         "response_time": 3.932685613632202,
         "num_sources": 5,
         "sources": [
-          "DEMO Requirements.pdf",
-          "citi cde img11162018_0001.pdf",
-          "img11162018_0002.docx",
-          "2022-dfast-instructions.pdf",
-          "2022-dfast-instructions.pdf"
+          "grc_documents_phase4_044",
+          "grc_documents_phase4_028",
+          "grc_documents_phase4_125",
+          "grc_documents_phase4_005",
+          "grc_documents_phase4_005"
         ]
       }
     ]
@@ -169,30 +169,30 @@
     "results": [
       {
         "question": "What are the top 5 compliance risks identified in these documents?",
-        "answer": "\n\nBased on the analysis of the provided documents, the identified compliance risks can be summarized as follows:\n\n1. **Software Licensure Compliance**: This risk is explicitly mentioned in one document and refers to potential legal or financial penalties for failing to comply with licensing requirements.\n\n2. **Data Integrity Threats**: Although not directly listed, the context from another document suggests vulnerabilities that could affect data integrity, which is a significant compliance concern.\n\n3. **Security Vulnerabilities**: The same document highlights risks related to security breaches, indicating a potential threat area requiring attention.\n\n4. **Privacy Issues**: The discussion on data privacy underscores the importance of adhering to privacy regulations and policies.\n\n5. **Compliance with Laws and Regulations**: This is a broad category that includes various legal requirements and standards an organization must meet.\n\nThese risks collectively represent key areas where compliance challenges may arise, based on the provided context.",
+        "answer": "\n\nBased on the analysis of the provided documents, the identified compliance risks can be summarized as follows:\n\n1. **grc_documents_phase4_085**: This risk is explicitly mentioned in one document and refers to potential legal or financial penalties for failing to comply with licensing requirements.\n\n2. **Data Integrity Threats**: Although not directly listed, the context from another document suggests vulnerabilities that could affect data integrity, which is a significant compliance concern.\n\n3. **Security Vulnerabilities**: The same document highlights risks related to security breaches, indicating a potential threat area requiring attention.\n\n4. **Privacy Issues**: The discussion on data privacy underscores the importance of adhering to privacy regulations and policies.\n\n5. **grc_documents_phase4_064**: This is a broad category that includes various legal requirements and standards an organization must meet.\n\nThese risks collectively represent key areas where compliance challenges may arise, based on the provided context.",
         "answer_length": 1058,
         "response_time": 19.185261726379395,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "Practical-IT-Policies-and-Procedures.pdf",
-          "spp Practical-IT-Policies-and-Procedures.pdf",
-          "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
-          "FM Material Weak img11162018_0003.pdf"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_085",
+          "grc_documents_phase4_094",
+          "grc_documents_phase4_088",
+          "grc_documents_phase4_064"
         ]
       },
       {
         "question": "Which documents discuss security controls?",
-        "answer": "\n\nThe documents that discuss security controls are:\n\n1. COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf\n2. 472019 WIP vp summary xout (submitted completed).docx\n\nThese sources provide detailed information on defining and categorizing security controls within an organization's framework.",
+        "answer": "\n\nThe documents that discuss security controls are:\n\n1. grc_documents_phase4_035\n2. grc_documents_phase4_116\n\nThese sources provide detailed information on defining and categorizing security controls within an organization's framework.",
         "answer_length": 283,
         "response_time": 3.06579852104187,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_112",
+          "grc_documents_phase4_136"
         ]
       },
       {
@@ -202,25 +202,25 @@
         "response_time": 3.573754072189331,
         "num_sources": 5,
         "sources": [
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx"
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114"
         ]
       },
       {
         "question": "How do these documents address regulatory compliance?",
-        "answer": "\n\nThe provided documents address regulatory compliance through several key points:\n\n1. **COBIT Structure.pdf**: Explicitly mentions ME3 Ensure Regulatory Compliance and ME4 Provide IT Governance, indicating a direct focus on regulatory compliance as part of IT governance.\n\n2. **WIP vp Summary xout.docx**: Classifies various aspects related to regulated information, such as laws governing, pertinent factors for compliance, access limitations, potential harm, individual details, source code, and financial pre-release. This highlights the importance of managing regulated information responsibly.\n\n3. **COBIT Word Summary**: Emphasizes that while a vendor manages data, the user must ensure compliance with regulations on privacy, data retention, and breach notifications, underscoring the user's responsibility in adhering to legal requirements.\n\n4. **Additional COBIT Document**: Reinforces the importance of identifying legal requirements, avoiding unlawful acts, and ensuring policy adherence through periodic reviews, further emphasizing regulatory compliance.\n\nIn summary, these documents collectively address regulatory compliance by outlining necessary measures, classifying relevant factors, and emphasizing the user's role in ensuring they meet legal requirements.",
+        "answer": "\n\nThe provided documents address regulatory compliance through several key points:\n\n1. **grc_documents_phase4_035**: Explicitly mentions ME3 Ensure Regulatory Compliance and ME4 Provide IT Governance, indicating a direct focus on regulatory compliance as part of IT governance.\n\n2. **grc_documents_phase4_115**: Classifies various aspects related to regulated information, such as laws governing, pertinent factors for compliance, access limitations, potential harm, individual details, source code, and financial pre-release. This highlights the importance of managing regulated information responsibly.\n\n3. **grc_documents_phase4_114**: Emphasizes that while a vendor manages data, the user must ensure compliance with regulations on privacy, data retention, and breach notifications, underscoring the user's responsibility in adhering to legal requirements.\n\n4. **grc_documents_phase4_033**: Reinforces the importance of identifying legal requirements, avoiding unlawful acts, and ensuring policy adherence through periodic reviews, further emphasizing regulatory compliance.\n\nIn summary, these documents collectively address regulatory compliance by outlining necessary measures, classifying relevant factors, and emphasizing the user's role in ensuring they meet legal requirements.",
         "answer_length": 1277,
         "response_time": 5.152048826217651,
         "num_sources": 5,
         "sources": [
-          "COBIT structure.pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf"
+          "grc_documents_phase4_032",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_035"
         ]
       },
       {
@@ -230,11 +230,11 @@
         "response_time": 5.843031883239746,
         "num_sources": 5,
         "sources": [
-          "DEMO Requirements.pdf",
-          "citi cde img11162018_0001.pdf",
-          "img11162018_0002.docx",
-          "2022-dfast-instructions.pdf",
-          "2022-dfast-instructions.pdf"
+          "grc_documents_phase4_044",
+          "grc_documents_phase4_028",
+          "grc_documents_phase4_125",
+          "grc_documents_phase4_005",
+          "grc_documents_phase4_005"
         ]
       }
     ]
@@ -249,30 +249,30 @@
     "results": [
       {
         "question": "What are the top 5 compliance risks identified in these documents?",
-        "answer": "Based on the provided documents, here's a breakdown of the top 5 compliance risks identified:\n\n1. **Software Licensure Compliance:** Explicitly listed as an area of risk in \"Practical-IT-Policies-and-Procedures.pdf.\"\n2. **Compliance with Laws and Regulations:** Mentioned within the Risk Analysis section of \"FM Material Weak img11162018_0003.pdf\" as a general category of risk.\n3. **Potential Impact of Compliance Deviations (Revenue/Profit/Safety Loss):** Highlighted in \"SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf,\" indicating financial and safety risks associated with non-compliance.\n4. **Time Loss for Lack of Access:** Also listed as a potential impact of compliance deviations in the \"SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf\" document.\n5. **Data Integrity, Security, Availability, and Privacy:** Identified as risks within business processes needing analysis in \u201cFM Material Weak img11162018_0003.pdf\u201d.\n\n\n\nIt's important to note that the documents provide a mix of general risk categories and specific examples.",
+        "answer": "Based on the provided documents, here's a breakdown of the top 5 compliance risks identified:\n\n1. **grc_documents_phase4_085:** Explicitly listed as an area of risk in \"grc_documents_phase4_085.\"\n2. **grc_documents_phase4_064:** Mentioned within the Risk Analysis section of \"grc_documents_phase4_064\" as a general category of risk.\n3. **Potential Impact of Compliance Deviations (Revenue/Profit/Safety Loss):** Highlighted in \"grc_documents_phase4_088,\" indicating financial and safety risks associated with non-compliance.\n4. **Time Loss for Lack of Access:** Also listed as a potential impact of compliance deviations in the \"grc_documents_phase4_088\" document.\n5. **Data Integrity, Security, Availability, and Privacy:** Identified as risks within business processes needing analysis in \u201cgrc_documents_phase4_064\u201d.\n\n\n\nIt's important to note that the documents provide a mix of general risk categories and specific examples.",
         "answer_length": 1070,
         "response_time": 27.254759311676025,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "Practical-IT-Policies-and-Procedures.pdf",
-          "spp Practical-IT-Policies-and-Procedures.pdf",
-          "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
-          "FM Material Weak img11162018_0003.pdf"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_085",
+          "grc_documents_phase4_094",
+          "grc_documents_phase4_088",
+          "grc_documents_phase4_064"
         ]
       },
       {
         "question": "Which documents discuss security controls?",
-        "answer": "Based on the provided context, the following documents discuss security controls:\n\n*   **COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf:** This document explicitly mentions \"security-related controls\" and discusses a \"security control baseline.\" It also references compensating security controls.\n*   **472019 WIP vp summary xout (submitted completed).docx:** This document has a section specifically titled \"Security controls\".\n*   **Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf:** This document discusses \"security measures\" and mentions security from a lifecycle point of view, including initiation where system sensitivity is analyzed.",
+        "answer": "Based on the provided context, the following documents discuss security controls:\n\n*   **grc_documents_phase4_035:** This document explicitly mentions \"security-related controls\" and discusses a \"security control baseline.\" It also references compensating security controls.\n*   **grc_documents_phase4_116:** This document has a section specifically titled \"Security controls\".\n*   **grc_documents_phase4_112:** This document discusses \"security measures\" and mentions security from a lifecycle point of view, including initiation where system sensitivity is analyzed.",
         "answer_length": 646,
         "response_time": 2.8289506435394287,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_112",
+          "grc_documents_phase4_136"
         ]
       },
       {
@@ -282,11 +282,11 @@
         "response_time": 2.829869270324707,
         "num_sources": 5,
         "sources": [
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx"
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114"
         ]
       },
       {
@@ -296,25 +296,25 @@
         "response_time": 3.97334361076355,
         "num_sources": 5,
         "sources": [
-          "COBIT structure.pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf"
+          "grc_documents_phase4_032",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_035"
         ]
       },
       {
         "question": "Summarize the GRC framework across all documents.",
-        "answer": "Okay, here's a summary of the GRC elements present across the provided documents. It\u2019s important to note that these documents appear to be focused on specific processes and reporting rather than presenting a holistic, defined GRC *framework*. However, we can extract key components related to Governance, Risk Management, and Compliance:\n\n**1. Governance & Documentation (Across Multiple Documents):**\n\n*   **Responsibility:** Businesses/Regions are responsible for creating and maintaining complete and current documentation. This is a core governance element \u2013 assigning accountability.\n*   **Data Mapping & Process Documentation:** A key aspect of governance involves documenting how source system data fields map to GCBC critical data elements, how data is pooled and segmented, and the end-to-end process from acquisition to manipulation within GCBC.  This ensures transparency and understanding of data flows.\n\n**2. Risk Management (Across Multiple Documents & 2022-dfast-instructions.pdf):**\n\n*   **Root Cause Analysis:** A critical risk management activity is conducting root cause analysis when issues arise.\n*   **Remediation Plans:** Following root cause analysis, remediation plans must be executed to address identified risks.\n*   **Operational Risk:** The DF AST-14A Summary Schedule specifically includes data collection related to Operational Risk.\n*   **Projections & EUCs:**  Risk management involves projections of losses, revenues, expenses, balances, and RWAs (Risk Weighted Assets). These are often managed through spreadsheets, databases, or desktop applications (EUCs - End User Computations). Documentation is required for the methodology used to produce these projections.\n\n**3. Compliance (Across Multiple Documents & 2022-dfast-instructions.pdf):**\n\n*   **Summary Schedule Reporting:** The DF AST-14A Summary Schedule itself represents a compliance requirement, as it's a structured reporting exercise covering various financial and risk areas (Income Statement, Balance Sheet, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, PPNR).\n*   **Methodology Documentation:** Compliance requires documenting the methodology used to produce projections for the Summary Schedule.\n\n**4. User Interface/Framework Presentation (DEMO Requirements.pdf):**\n\n*   This document describes a user interface element where users can click on areas like \"Internal Controls,\" \"Risk Management,\" etc., and see brief descriptions. It also allows for scrolling and zooming of a framework view, and access to sample reports. This suggests an attempt to *present* GRC elements in an accessible way, but doesn't define the underlying GRC program itself.\n\n\n\n**In essence, these documents highlight components of a GRC program rather than presenting a unified framework.** The focus is on specific processes (data mapping, reporting), risk mitigation activities (root cause analysis, remediation), and documentation requirements to ensure compliance and transparency.",
+        "answer": "Okay, here's a summary of the GRC elements present across the provided documents. It\u2019s important to note that these documents appear to be focused on specific processes and reporting rather than presenting a holistic, defined GRC *framework*. However, we can extract key components related to Governance, Risk Management, and Compliance:\n\n**1. Governance & Documentation (Across Multiple Documents):**\n\n*   **Responsibility:** Businesses/Regions are responsible for creating and maintaining complete and current documentation. This is a core governance element \u2013 assigning accountability.\n*   **Data Mapping & Process Documentation:** A key aspect of governance involves documenting how source system data fields map to GCBC critical data elements, how data is pooled and segmented, and the end-to-end process from acquisition to manipulation within GCBC.  This ensures transparency and understanding of data flows.\n\n**2. Risk Management (Across Multiple Documents & grc_documents_phase4_005):**\n\n*   **Root Cause Analysis:** A critical risk management activity is conducting root cause analysis when issues arise.\n*   **Remediation Plans:** Following root cause analysis, remediation plans must be executed to address identified risks.\n*   **Operational Risk:** The DF AST-14A Summary Schedule specifically includes data collection related to Operational Risk.\n*   **Projections & EUCs:**  Risk management involves projections of losses, revenues, expenses, balances, and RWAs (Risk Weighted Assets). These are often managed through spreadsheets, databases, or desktop applications (EUCs - End User Computations). Documentation is required for the methodology used to produce these projections.\n\n**3. Compliance (Across Multiple Documents & grc_documents_phase4_005):**\n\n*   **Summary Schedule Reporting:** The DF AST-14A Summary Schedule itself represents a compliance requirement, as it's a structured reporting exercise covering various financial and risk areas (Income Statement, Balance Sheet, Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, PPNR).\n*   **Methodology Documentation:** Compliance requires documenting the methodology used to produce projections for the Summary Schedule.\n\n**4. User Interface/Framework Presentation (grc_documents_phase4_044):**\n\n*   This document describes a user interface element where users can click on areas like \"Internal Controls,\" \"Risk Management,\" etc., and see brief descriptions. It also allows for scrolling and grc_documents_phase4_137ing of a framework view, and access to sample reports. This suggests an attempt to *present* GRC elements in an accessible way, but doesn't define the underlying GRC program itself.\n\n\n\n**In essence, these documents highlight components of a GRC program rather than presenting a unified framework.** The focus is on specific processes (data mapping, reporting), risk mitigation activities (root cause analysis, remediation), and documentation requirements to ensure compliance and transparency.",
         "answer_length": 2988,
         "response_time": 9.479415893554688,
         "num_sources": 5,
         "sources": [
-          "DEMO Requirements.pdf",
-          "citi cde img11162018_0001.pdf",
-          "img11162018_0002.docx",
-          "2022-dfast-instructions.pdf",
-          "2022-dfast-instructions.pdf"
+          "grc_documents_phase4_044",
+          "grc_documents_phase4_028",
+          "grc_documents_phase4_125",
+          "grc_documents_phase4_005",
+          "grc_documents_phase4_005"
         ]
       }
     ]
@@ -329,30 +329,30 @@
     "results": [
       {
         "question": "What are the top 5 compliance risks identified in these documents?",
-        "answer": "The top 5 compliance risks identified in the provided documents are:  \n\n1. **Software Licensure Compliance**  \n   - Explicitly mentioned in *Practical-IT-Policies-and-Procedures.pdf* as a key risk area.  \n\n2. **Compliance with Laws and Regulations**  \n   - Highlighted in *FM Material Weak img11162018_0003.pdf* as a critical risk factor, with potential impacts on data integrity, security, and operational continuity.  \n\n3. **Data Privacy Compliance**  \n   - Referenced in *FM Material Weak img11162018_0003.pdf* as a threat to privacy, tied to compliance requirements.  \n\n4. **Data Security Compliance**  \n   - Emphasized in *FM Material Weak img11162018_0003.pdf* as a risk to data integrity and availability.  \n\n5. **Non-Compliance with IT Standards (e.g., COBIT, Orange Book, Common Criteria)**  \n   - Noted in *COBIT-Mapping-Overview-2nd-Ed-3-2006.pdf*, where non-compliance risks exist if the organization has an inherent need to adhere to these standards.  \n\nThese risks are derived from the explicit mentions and contextual implications in the documents.",
+        "answer": "The top 5 compliance risks identified in the provided documents are:  \n\n1. **grc_documents_phase4_085**  \n   - Explicitly mentioned in *grc_documents_phase4_085* as a key risk area.  \n\n2. **grc_documents_phase4_064**  \n   - Highlighted in *grc_documents_phase4_064* as a critical risk factor, with potential impacts on data integrity, security, and operational continuity.  \n\n3. **grc_documents_phase4_064**  \n   - Referenced in *grc_documents_phase4_064* as a threat to privacy, tied to compliance requirements.  \n\n4. **grc_documents_phase4_064**  \n   - Emphasized in *grc_documents_phase4_064* as a risk to data integrity and availability.  \n\n5. **grc_documents_phase4_035 (e.g., grc_documents_phase4_035)**  \n   - Noted in *grc_documents_phase4_035*, where non-compliance risks exist if the organization has an inherent need to adhere to these standards.  \n\nThese risks are derived from the explicit mentions and contextual implications in the documents.",
         "answer_length": 1063,
         "response_time": 30.106393814086914,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "Practical-IT-Policies-and-Procedures.pdf",
-          "spp Practical-IT-Policies-and-Procedures.pdf",
-          "SAMPLE Report Risks-Threats-Vulnerabilities DOC MGNT & IMAGING.pdf",
-          "FM Material Weak img11162018_0003.pdf"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_085",
+          "grc_documents_phase4_094",
+          "grc_documents_phase4_088",
+          "grc_documents_phase4_064"
         ]
       },
       {
         "question": "Which documents discuss security controls?",
-        "answer": "The documents that discuss security controls are:  \n1. **COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf**  \n   - This document explicitly addresses defining security-related controls, tailoring a security control baseline, and provides guidance on implementing controls, including compensating security controls and scoping considerations.  \n\n2. **Yip SUMM 111 COBIT4.1-executive_summary-membership.docx**  \n   - While focusing on security from a life cycle perspective, it touches on security measures and their alignment with organizational changes, legal issues, and societal factors, which indirectly relate to control frameworks.  \n\nOther documents (e.g., the \"472019 WIP vp summary xout\" file) focus on data classification rather than security controls.",
+        "answer": "The documents that discuss security controls are:  \n1. **grc_documents_phase4_035**  \n   - This document explicitly addresses defining security-related controls, tailoring a security control baseline, and provides guidance on implementing controls, including compensating security controls and scoping considerations.  \n\n2. **grc_documents_phase4_136**  \n   - While focusing on security from a life cycle perspective, it touches on security measures and their alignment with organizational changes, legal issues, and societal factors, which indirectly relate to control frameworks.  \n\nOther documents (e.g., the \"472019 WIP vp summary xout\" file) focus on data classification rather than security controls.",
         "answer_length": 756,
         "response_time": 6.703503370285034,
         "num_sources": 5,
         "sources": [
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.pdf",
-          "Yip SUMM 111 COBIT4.1-executive_summary-membership.docx"
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_035",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_112",
+          "grc_documents_phase4_136"
         ]
       },
       {
@@ -362,11 +362,11 @@
         "response_time": 7.190675497055054,
         "num_sources": 5,
         "sources": [
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "Infotech Template Merge summary xout (1-29).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx"
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_128",
+          "grc_documents_phase4_114"
         ]
       },
       {
@@ -376,25 +376,25 @@
         "response_time": 7.188169002532959,
         "num_sources": 5,
         "sources": [
-          "COBIT structure.pdf",
-          "472019 WIP vp summary xout (submitted completed).docx",
-          "452019 WIP vp COBIT Word Summary xout.docx",
-          "472019 WIP vp summary xout (start).docx",
-          "COBIT-Mapping-Overview-2nd-Ed-3-2006[1].pdf"
+          "grc_documents_phase4_032",
+          "grc_documents_phase4_116",
+          "grc_documents_phase4_114",
+          "grc_documents_phase4_115",
+          "grc_documents_phase4_035"
         ]
       },
       {
         "question": "Summarize the GRC framework across all documents.",
-        "answer": "The GRC (Governance, Risk, and Compliance) framework across the provided documents emphasizes **user interaction, risk management processes, documentation standards, and compliance reporting**. Here's a structured summary:\n\n---\n\n### **1. User Interface & Framework Navigation**  \n- **Interactive Framework**: Users can click on sections like *Internal Controls*, *Unification Area*, *Risk Management*, etc., to view brief descriptions.  \n- **Navigation Features**:  \n  - Scroll left/right to view the entire framework.  \n  - Zoom in/out for detailed views.  \n  - Access *Sample Reports* via a dedicated button for reference.  \n\n---\n\n### **2. Risk Management & Remediation**  \n- **Root Cause Analysis**: Conducted to identify underlying issues.  \n- **Remediation Plans**: Executed to address identified risks or gaps.  \n- **Closure**: Ensured to confirm resolution of issues.  \n- **Documentation Responsibilities**:  \n  - Businesses/Regions must maintain up-to-date documentation to:  \n    - Map source system data fields to GCBC critical data elements.  \n    - Describe data pooling, segmentation, and end-to-end processes (from data acquisition to GCBC).  \n\n---\n\n### **3. Compliance & Reporting**  \n- **DFAST Summary Schedule**:  \n  - Includes data collection worksheets for financial statements (Income Statement, Balance Sheet, Capital Statements), Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue (PPNR).  \n  - Requires **methodology documentation** for projections of losses, revenues, expenses, balances, and RWAs.  \n  - Emphasizes transparency in translating macroeconomic factors or market shocks into financial projections.  \n\n---\n\n### **4. Key Themes**  \n- **Governance**: Clear roles for businesses/regions in maintaining documentation and ensuring compliance.  \n- **Risk Management**: Focus on root cause analysis, remediation, and closure to mitigate risks.  \n- **Compliance**: Rigorous documentation and reporting standards to meet regulatory requirements (e.g., DFAS-T14A).  \n- **Technology**: Tools for user interaction (scrolling, zooming) and sample reports to support GRC processes.  \n\n---\n\nThis framework integrates **user-centric design**, **risk mitigation**, **compliance rigor**, and **transparent documentation** to ensure alignment with governance and regulatory standards.",
+        "answer": "The GRC (Governance, Risk, and Compliance) framework across the provided documents emphasizes **user interaction, risk management processes, documentation standards, and compliance reporting**. Here's a structured summary:\n\n---\n\n### **1. User Interface & Framework Navigation**  \n- **Interactive Framework**: Users can click on sections like *Internal Controls*, *Unification Area*, *Risk Management*, etc., to view brief descriptions.  \n- **Navigation Features**:  \n  - Scroll left/right to view the entire framework.  \n  - Zoom in/out for detailed views.  \n  - Access *Sample Reports* via a dedicated button for reference.  \n\n---\n\n### **2. Risk Management & Remediation**  \n- **Root Cause Analysis**: Conducted to identify underlying issues.  \n- **Remediation Plans**: Executed to address identified risks or gaps.  \n- **Closure**: Ensured to confirm resolution of issues.  \n- **Documentation Responsibilities**:  \n  - Businesses/Regions must maintain up-to-date documentation to:  \n    - Map source system data fields to GCBC critical data elements.  \n    - Describe data pooling, segmentation, and end-to-end processes (from data acquisition to GCBC).  \n\n---\n\n### **3. Compliance & Reporting**  \n- **DFAST Summary Schedule**:  \n  - Includes data collection worksheets for financial statements (Income Statement, Balance Sheet, Capital Statements), Retail, Securities, Trading, Counterparty Credit Risk, Operational Risk, and Pre-Provision Net Revenue (PPNR).  \n  - Requires **methodology documentation** for projections of losses, revenues, expenses, balances, and RWAs.  \n  - Emphasizes transparency in translating macroeconomic factors or market shocks into financial projections.  \n\n---\n\n### **4. Key Themes**  \n- **Governance**: Clear roles for businesses/regions in maintaining documentation and ensuring compliance.  \n- **Risk Management**: Focus on root cause analysis, remediation, and closure to mitigate risks.  \n- **Compliance**: Rigorous documentation and reporting standards to meet regulatory requirements (e.g., DFAS-T14A).  \n- **Technology**: Tools for user interaction (scrolling, grc_documents_phase4_137ing) and sample reports to support GRC processes.  \n\n---\n\nThis framework integrates **user-centric design**, **risk mitigation**, **compliance rigor**, and **transparent documentation** to ensure alignment with governance and regulatory standards.",
         "answer_length": 2353,
         "response_time": 8.041293621063232,
         "num_sources": 5,
         "sources": [
-          "DEMO Requirements.pdf",
-          "citi cde img11162018_0001.pdf",
-          "img11162018_0002.docx",
-          "2022-dfast-instructions.pdf",
-          "2022-dfast-instructions.pdf"
+          "grc_documents_phase4_044",
+          "grc_documents_phase4_028",
+          "grc_documents_phase4_125",
+          "grc_documents_phase4_005",
+          "grc_documents_phase4_005"
         ]
       }
     ]

@@ -1,43 +1,74 @@
-// workisez - Main JavaScript
+// ============================================================
+// workisez.com - Main JavaScript
+// ============================================================
 
 document.addEventListener('DOMContentLoaded', function() {
-    console.log('workisez loaded');
+    console.log('🔵 workisez loaded successfully');
     
-    // Smooth scroll for navigation links
+    // ---------- SMOOTH SCROLL (internal links) ----------
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
-            e.preventDefault();
-            const target = document.querySelector(this.getAttribute('href'));
+            const targetId = this.getAttribute('href');
+            if (targetId === '#') return;
+            
+            const target = document.querySelector(targetId);
             if (target) {
-                target.scrollIntoView({ behavior: 'smooth' });
+                e.preventDefault();
+                const headerOffset = 80;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
             }
         });
     });
-    
-    // Dynamic year in footer
-    const yearSpan = document.querySelector('footer .year');
-    if (yearSpan) {
-        yearSpan.textContent = new Date().getFullYear();
-    }
-    
-    // Language toggle (placeholder)
-    const langToggle = document.getElementById('lang-toggle');
-    if (langToggle) {
-        langToggle.addEventListener('click', function() {
-            alert('Language toggle coming soon. English only for now.');
+
+    // ---------- ACTIVE SUB-NAV HIGHLIGHT ----------
+    const sections = document.querySelectorAll('.milestone-section');
+    const navLinks = document.querySelectorAll('.sub-nav ul li a');
+
+    if (sections.length > 0 && navLinks.length > 0) {
+        window.addEventListener('scroll', function() {
+            let current = '';
+            const scrollPos = window.scrollY + 100;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('active');
+                }
+            });
         });
     }
-});
 
-// Load data from JSON file (for dynamic content)
-async function loadSiteData() {
-    try {
-        const response = await fetch('content/site_data.json');
-        const data = await response.json();
-        console.log('Site data loaded:', data);
-        return data;
-    } catch (error) {
-        console.error('Error loading site data:', error);
-        return null;
+    // ---------- DYNAMIC YEAR IN FOOTER ----------
+    const yearElement = document.querySelector('footer .year');
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
     }
-}
+
+    // ---------- SCROLL TO TOP ----------
+    const backToTop = document.querySelector('.back-to-top a');
+    if (backToTop) {
+        backToTop.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+    }
+
+    console.log('✅ workisez initialized');
+});

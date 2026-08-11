@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milestone 8/11/2026 • workisez</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">workisez</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="milestone.html" class="active">Milestone 8/11/2026</a></li>
+                <li><a href="usecase.html">Use Case</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Milestone 8/11/2026</h1>
+            <p class="subtitle">Local GRC Ai Intelligence – Phase 4 Results</p>
+        </section>
+
+        <!-- SUB-NAVIGATION -->
+        <nav class="sub-nav">
+            <ul>
+                <li><a href="#architecture">Architecture</a></li>
+                <li><a href="#data">Data</a></li>
+                <li><a href="#lessons">Lessons</a></li>
+                <li><a href="#results">Results</a></li>
+            </ul>
+        </nav>
+
+        <!-- SECTION: Architecture -->
+        <section id="architecture" class="milestone-section">
+            <h2>Architecture</h2>
+            <div class="architecture-grid">
+                <div class="arch-card">
+                    <h3>RAG Pipeline</h3>
+                    <p>Retrieval-Augmented Generation using LangChain LCEL, ChromaDB vector store, and local OSO models.</p>
+                </div>
+                <div class="arch-card">
+                    <h3>Vector Database</h3>
+                    <p><strong>16,778 chunks</strong> embedded with nomic-embed-text via Ollama. Batch size: 250 chunks.</p>
+                    <p><em>Source: vector_store_metadata.json</em></p>
+                </div>
+                <div class="arch-card">
+                    <h3>Keyword Intelligence</h3>
+                    <p><strong>governance:</strong> 5,063 &bull; <strong>policy:</strong> 4,687 &bull; <strong>process:</strong> 3,286 &bull; <strong>security:</strong> 3,187</p>
+                    <p><em>Source: keyword_summary.json</em></p>
+                </div>
+                <div class="arch-card">
+                    <h3>Document Classification</h3>
+                    <p><strong>Hybrid:</strong> 57 (41.6%) &bull; <strong>Hybrid (Process/Procedure):</strong> 34 (24.8%) &bull; <strong>Policy:</strong> 23 (16.8%)</p>
+                    <p><em>Source: grc_intelligence_report.md</em></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Data -->
+        <section id="data" class="milestone-section">
+            <h2>Data & Workflow</h2>
+            <div class="data-content">
+                <h3>How We Built This</h3>
+                <p>We prepped 5 OSO models, ran scripts, debugged, tested, and released redacted intelligence.</p>
+                
+                <h4>Technical Stack</h4>
+                <ul class="tech-list">
+                    <li><strong>Hardware:</strong> RTX 5070 12GB VRAM • 32GB RAM • 2TB SSD</li>
+                    <li><strong>Software:</strong> Ollama • LangChain • ChromaDB • PyPDF2 • docx2txt</li>
+                    <li><strong>Models:</strong> Llama 3.1 • Mistral • DeepSeek • Gemma • Qwen</li>
+                    <li><strong>Embedding:</strong> nomic-embed-text (batch size: 250 chunks)</li>
+                </ul>
+
+                <h4>Key Metrics</h4>
+                <div class="data-metrics">
+                    <div class="metric">336 Documents → 16,778 Chunks</div>
+                    <div class="metric">139 Documents with Extractable Text</div>
+                    <div class="metric">5 Models Tested • 0% Error Rate</div>
+                    <div class="metric">100% Local Processing • Zero Data Exfiltration</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Lessons -->
+        <section id="lessons" class="milestone-section">
+            <h2>Lessons Learned</h2>
+            <div class="lessons-grid">
+                <div class="lesson-card">
+                    <h3>🔧 Ollama Batch Limit</h3>
+                    <p>Ollama fails on batches > 250 chunks. Fixed by processing in smaller batches with retry logic.</p>
+                </div>
+                <div class="lesson-card">
+                    <h3>📦 Deprecation Handling</h3>
+                    <p>langchain-community is sunset. Migrated to standalone packages: langchain-chroma, langchain-ollama, langchain-core.</p>
+                </div>
+                <div class="lesson-card">
+                    <h3>📄 OCR Gap Identified</h3>
+                    <p>59% of documents were image-based/scanned. OCR integration required for future milestones.</p>
+                </div>
+                <div class="lesson-card">
+                    <h3>🔒 Privacy Validated</h3>
+                    <p>All processing confirmed 100% local. No data ever leaves the machine.</p>
+                </div>
+                <div class="lesson-card">
+                    <h3>⚡ Version Resolution</h3>
+                    <p>Models that failed in earlier testing (DeepSeek, Gemma, Qwen) now pass with 0% error rate due to version updates.</p>
+                </div>
+                <div class="lesson-card">
+                    <h3>🔄 Retry Logic</h3>
+                    <p>Connection failures during embedding recovered with automatic retry (10s wait, 3 attempts).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Results -->
+        <section id="results" class="milestone-section">
+            <h2>Results</h2>
+            <div class="results-content">
+                <h3>Model Comparison</h3>
+                <table class="results-table">
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>Status</th>
+                            <th>Avg Time</th>
+                            <th>Avg Length</th>
+                            <th>Errors</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>Llama 3.1:8B</strong></td><td>Winner</td><td>5.16s</td><td>1,175</td><td>0</td></tr>
+                        <tr><td><strong>Mistral 7B</strong></td><td>Winner</td><td>4.07s</td><td>1,264</td><td>0</td></tr>
+                        <tr><td><strong>DeepSeek-R1:7B</strong></td><td>Winner</td><td>7.36s</td><td>903</td><td>0</td></tr>
+                        <tr><td><strong>Gemma 3:12B</strong></td><td>Winner</td><td>9.27s</td><td>1,389</td><td>0</td></tr>
+                        <tr><td><strong>Qwen3:8B</strong></td><td>Winner</td><td>11.85s</td><td>1,442</td><td>0</td></tr>
+                    </tbody>
+                </table>
+                <p class="source-note"><em>Source: model_comparison_summary.csv</em></p>
+
+                <h3>Top GRC Keywords</h3>
+                <div class="keyword-list">
+                    <span class="keyword">governance (5,063)</span>
+                    <span class="keyword">policy (4,687)</span>
+                    <span class="keyword">process (3,286)</span>
+                    <span class="keyword">security (3,187)</span>
+                    <span class="keyword">control (2,788)</span>
+                    <span class="keyword">risk (2,239)</span>
+                    <span class="keyword">audit (1,745)</span>
+                    <span class="keyword">compliance (1,416)</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BACK TO TOP -->
+        <div class="back-to-top">
+            <a href="#">↑ Back to Top</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 workisez. All rights reserved.</p>
+        <p><span class="footer-ai">Ai</span> • Local • Zero Trust • <a href="mailto:info@workisez.com">Contact</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
