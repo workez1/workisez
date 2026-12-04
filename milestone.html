@@ -1,172 +1,193 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Milestone 8/11/2026 • workisez</title>
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milestone • workisez</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">workisez</div>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="milestone.html" class="active">Milestone 8/11/2026</a></li>
-                <li><a href="usecase.html">Use Case</a></li>
-            </ul>
-        </nav>
-    </header>
+<header>
+  <nav>
+    <div class="logo">workisez</div>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="milestone.html" class="active">Milestone</a></li>
+      <li><a href="usecase.html">Use Case</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <main>
-        <section class="page-header">
-            <h1>Milestone 8/11/2026</h1>
-            <p class="subtitle">Local GRC Ai Intelligence – Phase 4 Results</p>
-        </section>
+<main>
+  <section class="page-header">
+    <h1>Milestone 9/11/2026</h1>
+    <p class="subtitle">Local GRC Ai Intelligence · Phase 5 Closure · 6,520 Documents · 123,538 Chunks</p>
 
-        <!-- SUB-NAVIGATION -->
-        <nav class="sub-nav">
-            <ul>
-                <li><a href="#architecture">Architecture</a></li>
-                <li><a href="#data">Data</a></li>
-                <li><a href="#lessons">Lessons</a></li>
-                <li><a href="#results">Results</a></li>
-            </ul>
-        </nav>
+    <!-- MILESTONE DROPDOWN -->
+    <div style="margin-top: 1.5rem;">
+      <label for="milestoneSelect" style="font-weight:600; margin-right:0.5rem;">Select Milestone:</label>
+      <select id="milestoneSelect"
+              onchange="if(this.value) window.location.href=this.value;"
+              style="padding:0.6rem 1.2rem; border-radius:8px; border:2px solid #0055a4; font-size:1rem; font-weight:600; background:white; color:#1a1a2e; cursor:pointer;">
+        <option value="milestone.html" selected>9/11/2026 — Phase 5 (Current)</option>
+        <option value="milestone-8-11-2026.html">8/11/2026 — Phase 4 (Archive)</option>
+      </select>
+    </div>
+  </section>
 
-        <!-- SECTION: Architecture -->
-        <section id="architecture" class="milestone-section">
-            <h2>Architecture</h2>
-            <div class="architecture-grid">
-                <div class="arch-card">
-                    <h3>RAG Pipeline</h3>
-                    <p>Retrieval-Augmented Generation using LangChain LCEL, ChromaDB vector store, and local OSO models.</p>
-                </div>
-                <div class="arch-card">
-                    <h3>Vector Database</h3>
-                    <p><strong>16,778 chunks</strong> embedded with nomic-embed-text via Ollama. Batch size: 250 chunks.</p>
-                    <p><em>Source: vector_store_metadata.json</em></p>
-                </div>
-                <div class="arch-card">
-                    <h3>Keyword Intelligence</h3>
-                    <p><strong>governance:</strong> 5,063 &bull; <strong>policy:</strong> 4,687 &bull; <strong>process:</strong> 3,286 &bull; <strong>security:</strong> 3,187</p>
-                    <p><em>Source: keyword_summary.json</em></p>
-                </div>
-                <div class="arch-card">
-                    <h3>Document Classification</h3>
-                    <p><strong>Hybrid:</strong> 57 (41.6%) &bull; <strong>Hybrid (Process/Procedure):</strong> 34 (24.8%) &bull; <strong>Policy:</strong> 23 (16.8%)</p>
-                    <p><em>Source: grc_intelligence_report.md</em></p>
-                </div>
-            </div>
-        </section>
+  <!-- SUB-NAVIGATION -->
+  <nav class="sub-nav">
+    <ul>
+      <li><a href="#architecture">Architecture</a></li>
+      <li><a href="#data">Data</a></li>
+      <li><a href="#lessons">Lessons</a></li>
+      <li><a href="#results">Results</a></li>
+    </ul>
+  </nav>
 
-        <!-- SECTION: Data -->
-        <section id="data" class="milestone-section">
-            <h2>Data & Workflow</h2>
-            <div class="data-content">
-                <h3>How We Built This</h3>
-                <p>We prepped 5 OSO models, ran scripts, debugged, tested, and released redacted intelligence.</p>
-                
-                <h4>Technical Stack</h4>
-                <ul class="tech-list">
-                    <li><strong>Hardware:</strong> RTX 5070 12GB VRAM • 32GB RAM • 2TB SSD</li>
-                    <li><strong>Software:</strong> Ollama • LangChain • ChromaDB • PyPDF2 • docx2txt</li>
-                    <li><strong>Models:</strong> Llama 3.1 • Mistral • DeepSeek • Gemma • Qwen</li>
-                    <li><strong>Embedding:</strong> nomic-embed-text (batch size: 250 chunks)</li>
-                </ul>
+  <!-- SECTION: Architecture -->
+  <section id="architecture" class="milestone-section">
+    <h2>Architecture</h2>
+    <div class="architecture-grid">
+      <div class="arch-card">
+        <h3>RAG Pipeline</h3>
+        <p>Retrieval-Augmented Generation using LangChain LCEL, ChromaDB vector store, and 5 local OSO models (Llama 3.1, Mistral, DeepSeek, Gemma, Qwen).</p>
+      </div>
+      <div class="arch-card">
+        <h3>Data Curation Pipeline</h3>
+        <p><strong>4-Tier Classifier:</strong> Option A (Binary Grep), Option B (Embedding Similarity), Option C (LLM Judge), Option D (Hybrid).</p>
+        <p><em>Source: phase5_benchmark_report.json</em></p>
+      </div>
+      <div class="arch-card">
+        <h3>Vector Database</h3>
+        <p><strong>123,538 chunks</strong> embedded with nomic-embed-text via Ollama. Chunk size: 500 / Overlap: 100 / Batch: 250.</p>
+        <p><em>Source: vector_store_metadata_phase5.json</em></p>
+      </div>
+      <div class="arch-card">
+        <h3>Zero Trust Security</h3>
+        <p>100% local execution. No proprietary data leaves the machine. Frontier cloud AI deferred to Phase 5B.</p>
+      </div>
+    </div>
+  </section>
 
-                <h4>Key Metrics</h4>
-                <div class="data-metrics">
-                    <div class="metric">336 Documents → 16,778 Chunks</div>
-                    <div class="metric">139 Documents with Extractable Text</div>
-                    <div class="metric">5 Models Tested • 0% Error Rate</div>
-                    <div class="metric">100% Local Processing • Zero Data Exfiltration</div>
-                </div>
-            </div>
-        </section>
+  <!-- SECTION: Data -->
+  <section id="data" class="milestone-section">
+    <h2>Data &amp; Workflow</h2>
+    <div class="data-content">
+      <h3>Data Curation Benchmark</h3>
+      <div class="data-metrics">
+        <div class="metric"><strong>18,074</strong><br>Files Indexed</div>
+        <div class="metric"><strong>9,046</strong><br>Candidates Identified</div>
+        <div class="metric"><strong>5,233</strong><br>Option A Pass (Binary Grep)</div>
+        <div class="metric"><strong>6,592</strong><br>Option B Pass (Embedding)</div>
+        <div class="metric"><strong>6,520</strong><br>Files Copied to Corpus</div>
+        <div class="metric"><strong>2,360</strong><br>Files Embedded</div>
+        <div class="metric"><strong>123,538</strong><br>Chunks Created</div>
+      </div>
 
-        <!-- SECTION: Lessons -->
-        <section id="lessons" class="milestone-section">
-            <h2>Lessons Learned</h2>
-            <div class="lessons-grid">
-                <div class="lesson-card">
-                    <h3>🔧 Ollama Batch Limit</h3>
-                    <p>Ollama fails on batches > 250 chunks. Fixed by processing in smaller batches with retry logic.</p>
-                </div>
-                <div class="lesson-card">
-                    <h3>📦 Deprecation Handling</h3>
-                    <p>langchain-community is sunset. Migrated to standalone packages: langchain-chroma, langchain-ollama, langchain-core.</p>
-                </div>
-                <div class="lesson-card">
-                    <h3>📄 OCR Gap Identified</h3>
-                    <p>59% of documents were image-based/scanned. OCR integration required for future milestones.</p>
-                </div>
-                <div class="lesson-card">
-                    <h3>🔒 Privacy Validated</h3>
-                    <p>All processing confirmed 100% local. No data ever leaves the machine.</p>
-                </div>
-                <div class="lesson-card">
-                    <h3>⚡ Version Resolution</h3>
-                    <p>Models that failed in earlier testing (DeepSeek, Gemma, Qwen) now pass with 0% error rate due to version updates.</p>
-                </div>
-                <div class="lesson-card">
-                    <h3>🔄 Retry Logic</h3>
-                    <p>Connection failures during embedding recovered with automatic retry (10s wait, 3 attempts).</p>
-                </div>
-            </div>
-        </section>
+      <h3>Corpus Breakdown</h3>
+      <ul class="tech-list">
+        <li><strong>DOCX:</strong> 2,697 files</li>
+        <li><strong>EXCEL:</strong> 1,470 files</li>
+        <li><strong>OTHER (PPT, HTML, VSD, MPP, TXT):</strong> 1,888 files</li>
+        <li><strong>PDF:</strong> 447 files</li>
+        <li><strong>IMAGES:</strong> 18 files</li>
+      </ul>
 
-        <!-- SECTION: Results -->
-        <section id="results" class="milestone-section">
-            <h2>Results</h2>
-            <div class="results-content">
-                <h3>Model Comparison</h3>
-                <table class="results-table">
-                    <thead>
-                        <tr>
-                            <th>Model</th>
-                            <th>Status</th>
-                            <th>Avg Time</th>
-                            <th>Avg Length</th>
-                            <th>Errors</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><strong>Llama 3.1:8B</strong></td><td>Winner</td><td>5.16s</td><td>1,175</td><td>0</td></tr>
-                        <tr><td><strong>Mistral 7B</strong></td><td>Winner</td><td>4.07s</td><td>1,264</td><td>0</td></tr>
-                        <tr><td><strong>DeepSeek-R1:7B</strong></td><td>Winner</td><td>7.36s</td><td>903</td><td>0</td></tr>
-                        <tr><td><strong>Gemma 3:12B</strong></td><td>Winner</td><td>9.27s</td><td>1,389</td><td>0</td></tr>
-                        <tr><td><strong>Qwen3:8B</strong></td><td>Winner</td><td>11.85s</td><td>1,442</td><td>0</td></tr>
-                    </tbody>
-                </table>
-                <p class="source-note"><em>Source: model_comparison_summary.csv</em></p>
+      <h3>Runtime &amp; Hardware</h3>
+      <ul class="tech-list">
+        <li><strong>5-Model Test on 1,000 Files:</strong> 5.51 hours</li>
+        <li><strong>GPU:</strong> NVIDIA RTX 5070 — 50% utilization, 66°C, 8.8/27.6 GB memory</li>
+        <li><strong>CPU:</strong> 8 cores / 16 threads — 7% utilization</li>
+        <li><strong>RAM:</strong> 12.6/31.1 GB used</li>
+      </ul>
+    </div>
+  </section>
 
-                <h3>Top GRC Keywords</h3>
-                <div class="keyword-list">
-                    <span class="keyword">governance (5,063)</span>
-                    <span class="keyword">policy (4,687)</span>
-                    <span class="keyword">process (3,286)</span>
-                    <span class="keyword">security (3,187)</span>
-                    <span class="keyword">control (2,788)</span>
-                    <span class="keyword">risk (2,239)</span>
-                    <span class="keyword">audit (1,745)</span>
-                    <span class="keyword">compliance (1,416)</span>
-                </div>
-            </div>
-        </section>
+  <!-- SECTION: Lessons -->
+  <section id="lessons" class="milestone-section">
+    <h2>Lessons</h2>
+    <div class="lessons-grid">
+      <div class="lesson-card">
+        <h3>Data Is the Bottleneck</h3>
+        <p>22 years of unstructured consulting data required a multi-tier classifier. Binary grep alone is fast but crude; embeddings add semantic depth.</p>
+      </div>
+      <div class="lesson-card">
+        <h3>Binary Files Pollute Corpora</h3>
+        <p>Extensions like <code>.rmt</code>, <code>.execution</code>, <code>.class</code> produced false positives. Filtering by extractable formats improved precision.</p>
+      </div>
+      <div class="lesson-card">
+        <h3>Threshold Tuning via HIL</h3>
+        <p>The 0.35 embedding threshold was validated by Human-In-The-Loop review — 5 of 5 human-readable files passed.</p>
+      </div>
+      <div class="lesson-card">
+        <h3>7B–11B Models Deliver Entry-Level Analysis</h3>
+        <p>Local OSO models produced Junior-to-Entry-level Q&amp;A on 6,520 documents with 100% zero-trust privacy.</p>
+      </div>
+      <div class="lesson-card">
+        <h3>Deduplication by Hash</h3>
+        <p>MD5 hashing in SQLite deduped files with identical content, even when filenames differed across client folders.</p>
+      </div>
+      <div class="lesson-card">
+        <h3>Retry Logic</h3>
+        <p>Connection failures during embedding recovered with automatic retry (10s wait, 3 attempts).</p>
+      </div>
+    </div>
+  </section>
 
-        <!-- BACK TO TOP -->
-        <div class="back-to-top">
-            <a href="#">↑ Back to Top</a>
-        </div>
-    </main>
+  <!-- SECTION: Results -->
+  <section id="results" class="milestone-section">
+    <h2>Results</h2>
+    <div class="results-content">
+      <h3>11 GRC Questions — Quality Scores (HIL)</h3>
+      <table class="results-table">
+        <thead>
+          <tr><th>#</th><th>Question</th><th>Score (5 = best)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Top 5 compliance risks</td><td>3.0</td></tr>
+          <tr><td>2</td><td>Security controls documents</td><td>5.0</td></tr>
+          <tr><td>3</td><td>Segregation of duties</td><td>3.5</td></tr>
+          <tr><td>4</td><td>Regulatory compliance</td><td>5.0</td></tr>
+          <tr><td>5</td><td>GRC framework summary</td><td>5.0</td></tr>
+          <tr><td>6</td><td>Common conclusions</td><td>3.5</td></tr>
+          <tr><td>7</td><td>Strengths &amp; weaknesses</td><td>3.0</td></tr>
+          <tr><td>8</td><td>Improvement recommendations</td><td>3.0</td></tr>
+          <tr><td>9</td><td>Buzz words &amp; frequencies</td><td>3.0</td></tr>
+          <tr><td>10</td><td>Document usefulness tiers</td><td>2.5</td></tr>
+          <tr><td>11</td><td>HML scorecard by PPP</td><td>1.0</td></tr>
+          <tr><td colspan="2"><strong>Average</strong></td><td><strong>3.45</strong></td></tr>
+        </tbody>
+      </table>
 
-    <footer>
-        <p>&copy; 2026 workisez. All rights reserved.</p>
-        <p><span class="footer-ai">Ai</span> • Local • Zero Trust • <a href="mailto:info@workisez.com">Contact</a></p>
-    </footer>
+      <h3>Model Comparison</h3>
+      <p>5 OSO models tested on 1,000 stratified files. Raw judgments: <em>llm_raw_judgments.json (818 pages)</em>.</p>
+      <p>HIL-VV sample (81 pages): <strong>~75% agreeable/useful</strong> · <strong>~25% require file-level double-check</strong>.</p>
+      <p class="source-note">Source: rag_results_phase5.json · phase5_benchmark_report.json · llm_raw_judgments.json</p>
 
-    <script src="js/main.js"></script>
+      <h3>Success Criteria</h3>
+      <ul class="tech-list">
+        <li>✅ 18,074 files indexed (target was 919+)</li>
+        <li>✅ 6,520 files curated into structured corpus</li>
+        <li>✅ 123,538 chunks embedded in ChromaDB</li>
+        <li>✅ 11 GRC questions answered with structured IRCSC format</li>
+        <li>✅ 5 OSO models benchmarked on 1,000 files</li>
+        <li>✅ Zero-trust, local-only execution</li>
+        <li>⏸️ OCR, Docker, Cloud AI deferred to Phase 5A/5B/5C</li>
+      </ul>
+
+      <div class="back-to-top">
+        <a href="#">Back to Top</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 workisez. All rights reserved.</p>
+  <p><span class="footer-ai">Ai</span> • Local • Zero Trust • <a href="mailto:info@workisez.com">Contact</a></p>
+</footer>
+<script src="js/main.js"></script>
 </body>
 </html>
